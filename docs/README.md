@@ -7,7 +7,7 @@
 - Henrique Araujo Soares
 - João Luiz da Silva
 
-**Comece por aqui:** [Passo a passo do que falta fazer](passo-a-passo-equipe.md)
+**Comece por aqui:** [Passo a passo do que falta fazer](passo-a-passo-equipe.md) · [Guia de commits da equipe](guia-commits-equipe.md) · [Modelo de registro dos testes](testes-usuarios/MODELO.md)
 
 ## Documentos
 

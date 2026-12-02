@@ -12,6 +12,8 @@ Tudo o que dava para fazer por computador já está pronto: jogo, testes automá
 - A cada novo push na `main`, o GitHub roda os testes e republica sozinho.
 
 ## 2. Commits reais de cada integrante
+> **Guia completo, com o que cada um faz e o que vai em cada commit:** [guia-commits-equipe.md](guia-commits-equipe.md)
+
 - [ ] Convidar os outros integrantes no repositório: **Settings → Collaborators → Add people**.
 - [ ] Cada integrante clona o repositório, configura o próprio Git (`git config user.name` / `user.email`) e faz **pelo menos um commit próprio** — por exemplo, registrando os resultados dos testes com usuários que aplicou (item 3) ou as anotações do vídeo.
 - [ ] Usar Pull Requests e revisar o PR de um colega.
