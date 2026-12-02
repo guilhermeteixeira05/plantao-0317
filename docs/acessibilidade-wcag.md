@@ -18,9 +18,9 @@ O Phaser desenha num `<canvas>`, que não é acessível por si só. Por isso:
 | Foco visível | `:focus-visible` com contorno amarelo de 3 px. |
 | Textos e rótulos | `label` em todos os campos; botões com nome acessível que **contém o texto visível** (2.5.3); `lang="pt-BR"`. |
 | Descrições adequadas | `aria-describedby` nas confirmações e no campo de código; cartão PNG com `alt` descritivo. |
-| Estados compreensíveis | `aria-pressed` nos disjuntores; `aria-expanded` no botão de tarefas; ✔/✖/🔒 + texto oculto "(concluída/bloqueada)". |
+| Estados compreensíveis | `aria-expanded` no botão de tarefas; ✔/✖/🔒 + texto oculto "(concluída/bloqueada)". |
 | Controles de tamanho adequado | Botões ≥ 48 px; joystick 140 px; botão E 108 px. |
-| Alternativas à cor | Caos: número + faixa + ícone; paciência: barra + "!"; disjuntores: "▲ LIGADO/▼ DESL."; termostato: "✔ OK/✖ FORA"; conferência: ✔/✖. |
+| Alternativas à cor | Caos: número + faixa + ícone; paciência: barra + "!"; termostato: "✔ OK/✖ FORA"; conferência: ✔/✖. |
 | Reduzir efeitos e animações | Opção + respeito a `prefers-reduced-motion`: sem tremor, sem piscar de lâmpadas, sem relâmpagos, sem flash de susto, animações CSS desligadas. |
 | Sustos suaves | Sons de susto mais baixos e sem tremor de tela. |
 | Controle de volume | Geral, música e efeitos + silenciar (também na pausa). |
@@ -83,7 +83,7 @@ Minigame do caixa, quadro de luz, diálogo de confirmação e tela de configura�
 Os avisos do HTML_CodeSniffer são pedidos de conferência humana (ex.: "verifique se o contraste sobre imagem de fundo é suficiente"), não falhas; o contraste foi conferido no item 3.5.
 
 ### 3.5 Contraste calculado — `npm run contraste`
-Fórmula de luminância do WCAG aplicada a **46 combinações** de texto × fundo, incluindo o **pior caso** dos painéis semitransparentes do HUD sobre o piso mais claro do mapa (o que o axe não consegue medir). Resultado: **46/46 atendem ao AA**. Uma combinação (dica dos eventos, 4,497:1) estava no limite e foi corrigida (painel mais opaco → 7,24:1). Tabela completa: [`evidencias/contraste-calculado.md`](evidencias/contraste-calculado.md).
+Fórmula de luminância do WCAG aplicada a **44 combinações** de texto × fundo, incluindo o **pior caso** dos painéis semitransparentes do HUD sobre o piso mais claro do mapa (o que o axe não consegue medir). Resultado: **44/44 atendem ao AA**. Uma combinação (dica dos eventos, 4,497:1) estava no limite e foi corrigida (painel mais opaco → 7,24:1). Tabela completa: [`evidencias/contraste-calculado.md`](evidencias/contraste-calculado.md).
 
 ### 3.6 Zoom 200%, celular e toque — `npm run evidencias`
 - **Zoom 200%** (1280×800 → 640×400 CSS): menu, configurações e "como jogar" sem rolagem horizontal ([imagem](evidencias/zoom-200-menu.png)).

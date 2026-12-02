@@ -17,7 +17,7 @@ Data da sessão de testes: **30/11/2026**. Ambiente: Windows 11, Node 26.13.1, n
 | `rules.test.ts` (13) | Caos (faixas, pressão, limites, multiplicador), liberação do fechamento, fim por tempo e por caos, desmaios perdoados, pontuação, multiplicador, títulos, conquistas |
 | `minigames-map.test.ts` (12) | Troco mínimo em R$, avaliação do troco, quadro de luz sempre solucionável, PVPS, rodo, conferência sem iscas iguais, termostato/cadeado/maquininha, mapa retangular, tudo alcançável, caminho dos clientes, linha de visão |
 | `services.test.ts` (12) | Open-Meteo (URLs, normalização, erros, cache, offline), LocalStorage (salvar/carregar, JSON corrompido, migração, recordes/diário, reset), texto de compartilhamento |
-| `ui-a11y.test.tsx` (7) | Minigame do caixa jogado por clique, erro + Esc sem penalidade, axe sem violações (caixa, disjuntores, confirmação, configurações), medidor de caos acessível |
+| `ui-a11y.test.tsx` (7) | Minigame do caixa jogado por clique, erro + Esc sem penalidade, axe sem violações (caixa, quadro de luz, confirmação, configurações), medidor de caos acessível |
 
 ### Bugs encontrados pelos testes e corrigidos
 1. **Dois apagões seguidos** nas dificuldades 4–5 (o teste de agenda pegou). Correção: o 2º apagão só pode vir depois do garantido.
@@ -36,7 +36,7 @@ Roteiros executados interagindo com a interface real (cliques/teclas nos minigam
 | 6 | Reposição: estoque → gôndola certa → minigame PVPS por clique | ✅ 2/2, 0 erros |
 | 7 | Conferência de estoque por clique nas caixas | ✅ |
 | 8 | Cliente chega, atendimento com troco perfeito | ✅ +260 pts |
-| 9 | Apagão + Sombra + lanterna + minigame de disjuntores | ✅ luz volta, Sombra some |
+| 9 | Apagão + Sombra + lanterna + quadro de luz | ✅ luz volta, Sombra some |
 | 10 | Geladeira aberta → Friozinho sai, deixa gelo → fechar a geladeira | ✅ |
 | 11 | Boneco de posto acorda → desligar o soprador | ✅ |
 | 12 | Freguês Sem Rosto → decisão → produto impossível → entregar | ✅ |
@@ -61,6 +61,7 @@ Roteiros executados interagindo com a interface real (cliques/teclas nos minigam
 9. **Contraste:** a dica dos eventos no HUD ficava em 4,497:1 no pior caso. Corrigido (7,24:1).
 10. **Boneco de posto mais rápido que o jogador** no Impossível (até ~175 px/s contra 150). Corrigido (máx. ≈149) + rangido de aviso.
 11. **Madrugada Impossível sem tempo suficiente** (faltavam ~20%). Rebalanceada junto com o Pânico (seção 4).
+12. **Quadro de luz simplificado (pedido do grupo, 02/12/2026):** o quebra-cabeça de 9 disjuntores foi trocado por um único botão "Religar a energia". O apagão continua perigoso por causa da Sombra e da caminhada até o Depósito.
 
 ## 4. Partidas automáticas completas (robô jogador) — `npm run partida -- <1-5>`
 
@@ -85,6 +86,8 @@ A semente é fixa por dificuldade, então qualquer um repete a mesma partida.
 | 4 Pânico | — | — | (rebalanceado junto com o Impossível) | ✅ Vitória 05:55, 9 s de sobra, 8/8, caos máx. 76%: difícil, mas possível |
 
 Arquivos de cada rodada (ações minuto a minuto, eventos, estatísticas e tela final): [`evidencias/partidas/`](evidencias/partidas/). Vídeo da partida do Calmo: `apresentacao/partida-demo-dificuldade-1-calmo.webm` (fica no computador, fora do Git, porque tem 85 MB).
+
+> As partidas acima foram jogadas com o quebra-cabeça antigo dos disjuntores. Com o botão simples o apagão ficou mais rápido de resolver, então as vitórias continuam valendo (o jogo só ficou um pouco mais fácil).
 
 > O robô **não substitui** jogadores reais: ele valida que as dificuldades são possíveis e que nada trava; diversão, clareza e medo só os testes com usuários medem.
 
@@ -112,7 +115,7 @@ Capturas: [`navegador-chrome.png`](evidencias/navegador-chrome.png), [`navegador
 - **Acessibilidade:**
   - axe: 0 violações em todas as telas, minigames e pausa;
   - HTML_CodeSniffer: 0 erros;
-  - contraste calculado: 46/46 combinações no AA (1 corrigida);
+  - contraste calculado: 44/44 combinações no AA (1 corrigida);
   - Lighthouse: Acessibilidade 100.
 
   Detalhes em [`acessibilidade-wcag.md`](acessibilidade-wcag.md).
@@ -129,7 +132,7 @@ Desempenho 95 · Acessibilidade 100 · Boas práticas 100 · SEO 91 (depois diss
 | Como jogar · Conquistas · Configurações · Recordes | [`como-jogar.png`](evidencias/como-jogar.png) · [`conquistas.png`](evidencias/conquistas.png) · [`configuracoes.png`](evidencias/configuracoes.png) · [`recordes.png`](evidencias/recordes.png) |
 | Clima real (Recife) e sem internet | [`clima-recife.png`](evidencias/clima-recife.png) · [`clima-erro-offline.png`](evidencias/clima-erro-offline.png) |
 | HUD da partida · fechamento bloqueado · apagão com lanterna | [`hud-partida.png`](evidencias/hud-partida.png) · [`fechamento-bloqueado.png`](evidencias/fechamento-bloqueado.png) · [`apagao-lanterna.png`](evidencias/apagao-lanterna.png) |
-| Minigames: troco · maquininha · disjuntores · cadeado | [`minigame-troco.png`](evidencias/minigame-troco.png) · [`minigame-maquininha.png`](evidencias/minigame-maquininha.png) · [`minigame-disjuntores.png`](evidencias/minigame-disjuntores.png) · [`minigame-cadeado.png`](evidencias/minigame-cadeado.png) |
+| Minigames: troco · maquininha · quadro de luz · cadeado | [`minigame-troco.png`](evidencias/minigame-troco.png) · [`minigame-maquininha.png`](evidencias/minigame-maquininha.png) · [`quadro-de-luz.png`](evidencias/quadro-de-luz.png) · [`minigame-cadeado.png`](evidencias/minigame-cadeado.png) |
 | Pausa · confirmação de apagar progresso | [`pausa.png`](evidencias/pausa.png) · [`confirmar-apagar.png`](evidencias/confirmar-apagar.png) |
 | Vitória · derrota explicada · cartão de compartilhamento | [`vitoria.png`](evidencias/vitoria.png) · [`por-que-perdi.png`](evidencias/por-que-perdi.png) · [`cartao-compartilhamento.png`](evidencias/cartao-compartilhamento.png) |
 | Celular em pé e deitado (com e sem a lista de tarefas) | [`hud-celular-em-pe.png`](evidencias/hud-celular-em-pe.png) · [`hud-celular-em-pe-tarefas-abertas.png`](evidencias/hud-celular-em-pe-tarefas-abertas.png) · [`hud-celular-deitado.png`](evidencias/hud-celular-deitado.png) · [`hud-celular-deitado-tarefas-abertas.png`](evidencias/hud-celular-deitado-tarefas-abertas.png) |

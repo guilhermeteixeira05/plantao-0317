@@ -22,7 +22,7 @@ const VIDEO_DIR = path.resolve('apresentacao');
 const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe';
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 // Tempo (ms) que uma pessoa leva para resolver cada minigame (estimativa conservadora).
-const THINK = { change: 7000, fefo: 5000, mop: 4000, lightsOut: 7000, stock: 7000, thermostat: 6000, padlock: 4000, cardMachine: 4000, decision: 3000 };
+const THINK = { change: 7000, fefo: 5000, mop: 4000, power: 1500, stock: 7000, thermostat: 6000, padlock: 4000, cardMachine: 4000, decision: 3000 };
 
 await mkdir(OUT, { recursive: true });
 if (VIDEO) await mkdir(VIDEO_DIR, { recursive: true });
@@ -284,27 +284,9 @@ async function solve(req) {
           await wait(60);
         }
       break;
-    case 'lightsOut': {
-      const press = (b, i) => {
-        const n = b.slice();
-        const r = Math.floor(i / 3);
-        const c = i % 3;
-        for (const [rr, cc] of [[r, c], [r - 1, c], [r + 1, c], [r, c - 1], [r, c + 1]]) if (rr >= 0 && rr < 3 && cc >= 0 && cc < 3) n[rr * 3 + cc] = !n[rr * 3 + cc];
-        return n;
-      };
-      let sol = [];
-      for (let mask = 0; mask < 512; mask++) {
-        let b = req.board;
-        const mv = [];
-        for (let i = 0; i < 9; i++) if (mask & (1 << i)) (b = press(b, i)), mv.push(i);
-        if (b.every(Boolean) && (!sol.length || mv.length < sol.length)) sol = mv;
-      }
-      for (const i of sol) {
-        await page.evaluate((k) => document.querySelectorAll('.breaker')[k]?.click(), i);
-        await wait(300);
-      }
+    case 'power':
+      await clickSel('.power-btn');
       break;
-    }
     case 'stock':
       for (const want of req.puzzle.requested) {
         await page.evaluate(

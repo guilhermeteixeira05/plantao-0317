@@ -56,7 +56,7 @@ export const EVENT_CATALOG: Record<EventId, EventDef> = {
     title: 'Apagão!',
     emoji: '⚡',
     description: 'A energia cai. Só a lanterna funciona e algo se move no escuro.',
-    hint: 'Vá ao quadro de luz no Depósito e religue os disjuntores.',
+    hint: 'Vá ao quadro de luz no Depósito e religue a energia.',
     kind: 'threat',
     weight: 1,
     minDifficulty: 1,

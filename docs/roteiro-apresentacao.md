@@ -8,7 +8,7 @@ Equipe: Guilherme Pereira Teixeira · Gabriel Pereira · Henrique Araujo Soares 
 | 0:40–1:40 | **Problema** | Falta de jogos curtos, acessíveis, sem instalação, rejogáveis e compartilháveis para quem joga sozinho em pausas curtas. | Henrique Araujo Soares |
 | 1:40–2:30 | **Público-alvo** | Personas (dizer que eram hipóteses + o que os testes com usuários confirmaram). | Henrique Araujo Soares |
 | 2:30–3:10 | **Solução** | Jogo web de terror cômico num mercadinho brasileiro 24h; desafio diário; clima real. | Gabriel Pereira |
-| 3:10–6:00 | **Demonstração de uma partida** | Menu → escolher cidade (clima real) → turno: caixa (troco), reposição, limpeza, um evento (apagão + disjuntores), uma ameaça (geladeira/Friozinho), fechamento → resultado → compartilhar. Mostrar também uma derrota e a tela "Por que perdi?". | Gabriel Pereira |
+| 3:10–6:00 | **Demonstração de uma partida** | Menu → escolher cidade (clima real) → turno: caixa (troco), reposição, limpeza, um evento (apagão + religar a energia no quadro de luz), uma ameaça (geladeira/Friozinho), fechamento → resultado → compartilhar. Mostrar também uma derrota e a tela "Por que perdi?". | Gabriel Pereira |
 | 6:00–7:00 | **Arquitetura** | Diagrama de `docs/arquitetura.md`: React (HTML acessível) × Phaser (mundo) × sistemas puros testáveis; eventos modulares; semente determinística. | João Luiz da Silva |
 | 7:00–7:40 | **API** | Open-Meteo: geocodificação + clima atual; cache; modo offline identificado; diário não muda com o clima; atribuição CC BY 4.0. | João Luiz da Silva |
 | 7:40–8:30 | **Heurísticas** | 3 ou 4 exemplos na tela: status (HUD), prevenção de erros (fechamento bloqueado), recuperação (Por que perdi?), controle (pausa/Esc). | Guilherme Pereira Teixeira |

@@ -24,7 +24,7 @@ export type MinigameRequest =
   | { type: 'change'; customerName: string; line: string; puzzle: ChangePuzzle; reversed?: boolean; showChange?: boolean }
   | { type: 'fefo'; category: ProductCategory; items: FefoItem[] }
   | { type: 'mop'; grid: MopGrid; spillLabel: string }
-  | { type: 'lightsOut'; board: boolean[] }
+  | { type: 'power' }
   | { type: 'stock'; puzzle: StockPuzzle; impossible?: string }
   | { type: 'thermostat'; fridges: Fridge[] }
   | { type: 'padlock'; code: number[]; start: number[] }

@@ -1,72 +1,72 @@
 ﻿
  RUN  v3.2.7 <projeto>
 
- ✓ src/tests/minigames-map.test.ts > Minigame do troco > troco mínimo com cédulas e moedas do Real 4ms
+ ✓ src/tests/minigames-map.test.ts > Minigame do troco > troco mínimo com cédulas e moedas do Real 6ms
  ✓ src/tests/minigames-map.test.ts > Minigame do troco > avalia troco certo, perfeito e errado 2ms
- ✓ src/tests/minigames-map.test.ts > Minigame do troco > quebra-cabeças gerados sempre têm troco positivo e múltiplo de 5 centavos 48ms
- ✓ src/tests/minigames-map.test.ts > Quadro de luz (lights out) > todo tabuleiro gerado tem solução e não começa resolvido 74ms
- ✓ src/tests/minigames-map.test.ts > Outros minigames > PVPS: ordem correta é do vencimento mais próximo ao mais distante 4ms
+ ✓ src/tests/minigames-map.test.ts > Minigame do troco > quebra-cabeças gerados sempre têm troco positivo e múltiplo de 5 centavos 104ms
+ ✓ src/tests/minigames-map.test.ts > Outros minigames > PVPS: ordem correta é do vencimento mais próximo ao mais distante 6ms
  ✓ src/tests/minigames-map.test.ts > Outros minigames > rodo limpa a grade (manchas grudentas precisam de 2 passadas) 1ms
- ✓ src/tests/minigames-map.test.ts > Outros minigames > conferência: só as caixas pedidas são corretas e as iscas diferem 29ms
+ ✓ src/tests/minigames-map.test.ts > Outros minigames > conferência: só as caixas pedidas são corretas e as iscas diferem 46ms
  ✓ src/tests/minigames-map.test.ts > Outros minigames > fechamento: termostato, cadeado e maquininha 1ms
  ✓ src/tests/minigames-map.test.ts > Mapa do mercadinho > grade retangular 1ms
  ✓ src/tests/minigames-map.test.ts > Mapa do mercadinho > todas as áreas e objetos são alcançáveis a partir do ponto inicial 8ms
  ✓ src/tests/minigames-map.test.ts > Mapa do mercadinho > clientes acham caminho da entrada até o caixa 2ms
  ✓ src/tests/minigames-map.test.ts > Mapa do mercadinho > paredes bloqueiam a linha de visão 0ms
- ✓ src/tests/core.test.ts > RNG determinístico > mesma semente gera a mesma sequência 4ms
+ ✓ src/tests/core.test.ts > RNG determinístico > mesma semente gera a mesma sequência 5ms
  ✓ src/tests/core.test.ts > RNG determinístico > sementes diferentes geram sequências diferentes 1ms
- ✓ src/tests/core.test.ts > RNG determinístico > int/range respeitam limites e fork é independente 28ms
+ ✓ src/tests/core.test.ts > RNG determinístico > int/range respeitam limites e fork é independente 42ms
  ✓ src/tests/core.test.ts > RNG determinístico > códigos de semente são legíveis e válidos 1ms
  ✓ src/tests/core.test.ts > Formatação > relógio vai de 03:17 a 06:00 1ms
- ✓ src/tests/core.test.ts > Formatação > dinheiro em reais 40ms
- ✓ src/tests/core.test.ts > Formatação > datas do desafio 3ms
+ ✓ src/tests/core.test.ts > Formatação > dinheiro em reais 88ms
+ ✓ src/tests/core.test.ts > Formatação > datas do desafio 4ms
  ✓ src/tests/core.test.ts > Sistema de eventos > todo evento do catálogo tem implementação 1ms
- ✓ src/tests/core.test.ts > Sistema de eventos > agenda é determinística para a mesma semente 2ms
- ✓ src/tests/core.test.ts > Sistema de eventos > agenda respeita quantidade, ordem temporal, apagão garantido e sem repetição seguida 208ms
- ✓ src/tests/core.test.ts > Sistema de eventos > clima real muda os pesos no modo livre (chuva → mais porta aberta pela chuva) 20ms
+ ✓ src/tests/core.test.ts > Sistema de eventos > agenda é determinística para a mesma semente 10ms
+ ✓ src/tests/core.test.ts > Sistema de eventos > agenda respeita quantidade, ordem temporal, apagão garantido e sem repetição seguida 369ms
+ ✓ src/tests/core.test.ts > Sistema de eventos > clima real muda os pesos no modo livre (chuva → mais porta aberta pela chuva) 40ms
  ✓ src/tests/core.test.ts > Sistema de eventos > o diretor adia a fila inteira sem mudar a ordem 1ms
- ✓ src/tests/core.test.ts > Desafio diário > mesmo dia = mesmo turno, independente do clima 1ms
- ✓ src/tests/core.test.ts > Desafio diário > dias diferentes = turnos diferentes 0ms
+ ✓ src/tests/core.test.ts > Desafio diário > mesmo dia = mesmo turno, independente do clima 2ms
+ ✓ src/tests/core.test.ts > Desafio diário > dias diferentes = turnos diferentes 4ms
  ✓ src/tests/core.test.ts > Desafio diário > no modo livre a chuva real adiciona uma poça na entrada 1ms
- ✓ src/tests/core.test.ts > Desafio diário > semente compartilhada usa a influência do link, não o clima local (amigos jogam igual) 2ms
+ ✓ src/tests/core.test.ts > Desafio diário > semente compartilhada usa a influência do link, não o clima local (amigos jogam igual) 11ms
  ✓ src/tests/core.test.ts > Desafio diário > lê links de desafio e de semente 1ms
- ✓ src/tests/core.test.ts > Desafio diário > plano gera clientes, sujeiras e reposições conforme a dificuldade 5ms
- ✓ src/tests/services.test.ts > Open-Meteo: códigos WMO > mapeia condições 3ms
- ✓ src/tests/services.test.ts > Open-Meteo: requisições > geocodificação monta a URL e normaliza resultados 4ms
- ✓ src/tests/services.test.ts > Open-Meteo: requisições > previsão "current" vira contexto do jogo marcado como dado real 2ms
+ ✓ src/tests/core.test.ts > Desafio diário > plano gera clientes, sujeiras e reposições conforme a dificuldade 1ms
+ ✓ src/tests/services.test.ts > Open-Meteo: códigos WMO > mapeia condições 4ms
+ ✓ src/tests/services.test.ts > Open-Meteo: requisições > geocodificação monta a URL e normaliza resultados 5ms
+ ✓ src/tests/services.test.ts > Open-Meteo: requisições > previsão "current" vira contexto do jogo marcado como dado real 3ms
  ✓ src/tests/services.test.ts > Open-Meteo: requisições > erro HTTP e resposta incompleta viram WeatherError 3ms
  ✓ src/tests/services.test.ts > Open-Meteo: cache e modo offline > usa o cache válido sem chamar a API 1ms
  ✓ src/tests/services.test.ts > Open-Meteo: cache e modo offline > API fora do ar: usa cache antigo (identificado) ou cai no clima fictício 1ms
- ✓ src/tests/services.test.ts > Persistência (LocalStorage) > salva e carrega sem perder dados 1ms
+ ✓ src/tests/services.test.ts > Persistência (LocalStorage) > salva e carrega sem perder dados 2ms
  ✓ src/tests/services.test.ts > Persistência (LocalStorage) > JSON corrompido volta ao padrão sem quebrar 0ms
- ✓ src/tests/services.test.ts > Persistência (LocalStorage) > migração preenche campos novos 0ms
+ ✓ src/tests/services.test.ts > Persistência (LocalStorage) > migração preenche campos novos 1ms
  ✓ src/tests/services.test.ts > Persistência (LocalStorage) > registra recordes, histórico, conquistas e melhor resultado do diário 3ms
  ✓ src/tests/services.test.ts > Persistência (LocalStorage) > reiniciar progresso preserva configurações 1ms
- ✓ src/tests/services.test.ts > Compartilhamento > texto traz data, tarefas, eventos, título e link 52ms
+ ✓ src/tests/services.test.ts > Compartilhamento > texto traz data, tarefas, eventos, título e link 80ms
  ✓ src/tests/rules.test.ts > Medidor de caos > faixas com nome 3ms
  ✓ src/tests/rules.test.ts > Medidor de caos > sobe com pressão, cai sem pressão e fica entre 0 e 100 1ms
  ✓ src/tests/rules.test.ts > Medidor de caos > clientes com pouca paciência e tarefas ignoradas no fim pesam mais 1ms
  ✓ src/tests/rules.test.ts > Medidor de caos > dificuldade multiplica o ganho de caos 1ms
- ✓ src/tests/rules.test.ts > Regras do turno > fechamento só libera depois das obrigatórias 1ms
- ✓ src/tests/rules.test.ts > Regras do turno > tempo esgotado e caos máximo encerram o turno 2ms
+ ✓ src/tests/rules.test.ts > Regras do turno > fechamento só libera depois das obrigatórias 2ms
+ ✓ src/tests/rules.test.ts > Regras do turno > tempo esgotado e caos máximo encerram o turno 3ms
  ✓ src/tests/rules.test.ts > Regras do turno > capturas perdoadas dependem da dificuldade 1ms
  ✓ src/tests/rules.test.ts > Pontuação e avaliações > vitória vale mais que derrota com as mesmas ações 1ms
  ✓ src/tests/rules.test.ts > Pontuação e avaliações > erros descontam e a pontuação nunca é negativa 0ms
  ✓ src/tests/rules.test.ts > Pontuação e avaliações > multiplicador da dificuldade 0ms
  ✓ src/tests/rules.test.ts > Pontuação e avaliações > títulos engraçados por desfecho 1ms
- ✓ src/tests/rules.test.ts > Conquistas > desbloqueia por situação e não repete as já obtidas 3ms
- ✓ src/tests/rules.test.ts > Conquistas > derrota pelo freezer tem conquista secreta 1ms
- ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > monta o troco por clique e conclui com sucesso 244ms
- ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > erro mostra mensagem e Esc cancela sem penalidade 40ms
- ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > não tem violações de acessibilidade detectáveis pelo axe 149ms
- ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > quadro de luz usa aria-pressed com texto (não só cor) 89ms
- ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > medidor de caos expõe valor e faixa para leitores de tela 9ms
- ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > confirmação destrutiva é um alertdialog com foco em Cancelar 32ms
- ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > tela de configurações sem violações detectáveis 135ms
+ ✓ src/tests/rules.test.ts > Conquistas > desbloqueia por situação e não repete as já obtidas 4ms
+ ✓ src/tests/rules.test.ts > Conquistas > derrota pelo freezer tem conquista secreta 0ms
+ ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > monta o troco por clique e conclui com sucesso 459ms
+ ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > erro mostra mensagem e Esc cancela sem penalidade 83ms
+ ✓ src/tests/ui-a11y.test.tsx > Minigame do caixa (componente) > não tem violações de acessibilidade detectáveis pelo axe 414ms
+ ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > quadro de luz: um botão religa a energia, com foco nele ao abrir 77ms
+ ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > quadro de luz: Esc fecha sem religar a energia 14ms
+ ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > medidor de caos expõe valor e faixa para leitores de tela 12ms
+ ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > confirmação destrutiva é um alertdialog com foco em Cancelar 50ms
+ ✓ src/tests/ui-a11y.test.tsx > Outros componentes acessíveis > tela de configurações sem violações detectáveis 328ms
 
  Test Files  5 passed (5)
       Tests  62 passed (62)
-   Start at  21:54:17
-   Duration  4.18s (transform 792ms, setup 0ms, collect 1.90s, tests 1.29s, environment 1.82s, prepare 1.23s)
+   Start at  18:05:38
+   Duration  7.54s (transform 1.56s, setup 0ms, collect 4.01s, tests 2.35s, environment 2.51s, prepare 2.10s)
 
 

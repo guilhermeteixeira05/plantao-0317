@@ -75,7 +75,7 @@ Páginas acessadas e conferidas em **30/11/2026**:
 | RF06 | Atender clientes (minigame de troco em R$) | ✅ |
 | RF07 | Repor produtos (estoque → gôndola certa → minigame PVPS) | ✅ |
 | RF08 | Limpar sujeiras (rodo + minigame de esfregar) | ✅ |
-| RF09 | Restaurar energia (minigame de disjuntores) | ✅ |
+| RF09 | Restaurar energia (botão no quadro de luz) | ✅ |
 | RF10 | Conferir estoque (minigame de códigos de lote) | ✅ |
 | RF11 | Fechar a loja (chaves, termostatos, porta dos fundos, cadeado) | ✅ |
 | RF12 | Sistema de eventos aleatórios configurável (≥10 eventos) | ✅ 12 eventos |
@@ -128,7 +128,7 @@ Páginas acessadas e conferidas em **30/11/2026**:
 | RA01 | Todos os menus, HUD e minigames operáveis por teclado | 2.1.1 |
 | RA02 | Foco visível e preso em diálogos; Esc fecha | 2.4.7, 2.1.2 |
 | RA03 | Contraste ≥ 4.5:1 no texto | 1.4.3 |
-| RA04 | Informação não depende só de cor (ícones/texto em caos, paciência, disjuntores, termostato) | 1.4.1 |
+| RA04 | Informação não depende só de cor (ícones/texto em caos, paciência, termostato) | 1.4.1 |
 | RA05 | Mensagens dinâmicas anunciadas (aria-live, role=status/alert) | 4.1.3 |
 | RA06 | Reduzir efeitos/animações; respeita `prefers-reduced-motion` | 2.3.3 (AAA, boa prática) / 2.2.2 |
 | RA07 | Sem piscadas perigosas com redução ativa; tremor de tela opcional | 2.3.1 |

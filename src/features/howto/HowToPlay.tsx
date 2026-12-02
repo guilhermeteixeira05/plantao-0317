@@ -29,7 +29,7 @@ export function HowToContent({ compact }: { compact?: boolean }) {
           <li><strong>Reposição:</strong> pegue o fardo no Estoque, leve à gôndola certa e organize por validade (vence antes vai na frente).</li>
           <li><strong>Limpeza:</strong> pegue o rodo no balde (canto do caixa) e esfregue as manchas. Poças são escorregadias!</li>
           <li><strong>Conferência:</strong> na mesa do Estoque, ache as caixas com código idêntico ao da nota.</li>
-          <li><strong>Energia:</strong> no apagão, vá ao quadro de luz no Depósito e ligue todos os disjuntores.</li>
+          <li><strong>Energia:</strong> no apagão, vá ao quadro de luz no Depósito e aperte o botão para religar a energia.</li>
           <li><strong>Fechamento:</strong> ache as chaves, ajuste as geladeiras (2–5 °C), tranque a porta dos fundos e, por último, a da frente.</li>
         </ul>
       </section>

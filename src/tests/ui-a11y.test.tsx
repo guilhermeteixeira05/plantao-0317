@@ -9,7 +9,6 @@ import { AppStoreProvider } from '../hooks/useAppStore';
 import { SettingsScreen } from '../features/settings/SettingsScreen';
 import { createRng } from '../utils/rng';
 import { createChangePuzzle } from '../game/minigames/changeMaking';
-import { createBoard } from '../game/minigames/lightsOut';
 
 afterEach(cleanup);
 // O jsdom não implementa canvas; o axe só usa para detectar ícones-ligadura.
@@ -50,12 +49,20 @@ describe('Minigame do caixa (componente)', () => {
 });
 
 describe('Outros componentes acessíveis', () => {
-  it('quadro de luz usa aria-pressed com texto (não só cor)', async () => {
-    const { container } = render(<MinigameHost req={{ type: 'lightsOut', board: createBoard(createRng('b'), 3) }} showHints onDone={() => {}} />);
-    const breakers = screen.getAllByRole('button', { pressed: true }).concat(screen.getAllByRole('button', { pressed: false }));
-    expect(breakers.length).toBe(9);
-    expect(container.textContent).toMatch(/LIGADO|DESL/);
+  it('quadro de luz: um botão religa a energia, com foco nele ao abrir', async () => {
+    const onDone = vi.fn();
+    const { container } = render(<MinigameHost req={{ type: 'power' }} showHints onDone={onDone} />);
+    const btn = screen.getByRole('button', { name: /Religar a energia/ });
+    expect(document.activeElement).toBe(btn);
+    fireEvent.click(btn);
+    expect(onDone).toHaveBeenCalledWith({ type: 'power', success: true, mistakes: 0 });
     expect(await axeViolations(container)).toEqual([]);
+  });
+  it('quadro de luz: Esc fecha sem religar a energia', () => {
+    const onDone = vi.fn();
+    render(<MinigameHost req={{ type: 'power' }} showHints onDone={onDone} />);
+    fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+    expect(onDone).toHaveBeenCalledWith(expect.objectContaining({ type: 'power', cancelled: true }));
   });
   it('medidor de caos expõe valor e faixa para leitores de tela', () => {
     render(<ChaosMeter value={62} tier={2} />);

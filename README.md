@@ -93,7 +93,7 @@ Com o jogo rodando (`npm run dev`), os roteiros abaixo controlam um navegador de
 ```bash
 npm run evidencias   # capturas de tela, axe, HTML_CodeSniffer, celular, zoom 200%, árvore ARIA
 npm run navegadores  # Chrome, Edge e WebKit (Safari): partida, teclado, minigame, pausa, resultado
-npm run contraste    # contraste WCAG de 46 combinações de cores (inclui o HUD sobre o mapa)
+npm run contraste    # contraste WCAG de 44 combinações de cores (inclui o HUD sobre o mapa)
 npm run partida -- 3 # robô joga um turno inteiro na dificuldade 3 (use --video para gravar)
 ```
 Resultados (axe e HTML_CodeSniffer: 0 erros; Lighthouse mobile: Acessibilidade 100; 3 motores de navegador; partidas automáticas): [docs/evidencias-testes.md](docs/evidencias-testes.md).

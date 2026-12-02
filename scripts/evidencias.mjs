@@ -214,7 +214,7 @@ const report = { htmlcs: {}, axe: {}, reflow: {}, errors: {} };
   await shot(page, 'minigame-maquininha.png');
   await page.keyboard.press('Escape');
 
-  // apagão + disjuntores
+  // apagão + quadro de luz
   await scene(page, () => {
     const s = window.__plantao;
     s.debugTeleport(15, 12);
@@ -231,7 +231,7 @@ const report = { htmlcs: {}, axe: {}, reflow: {}, errors: {} };
     s.tryInteract();
   });
   await wait(500);
-  await shot(page, 'minigame-disjuntores.png');
+  await shot(page, 'quadro-de-luz.png');
   await page.keyboard.press('Escape');
 
   // pausa

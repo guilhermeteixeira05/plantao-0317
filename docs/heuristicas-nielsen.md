@@ -17,9 +17,9 @@ Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design*
 
 ### H2 — Correspondência entre o sistema e o mundo real
 - **Conceito:** linguagem e convenções do usuário.
-- **Aplicação:** relógio de madrugada; troco com cédulas e moedas do Real; "primeiro que vence, primeiro que sai" (prática de reposição); maquininha "travada"; quadro de luz com disjuntores; termostato em °C; cadeado de 3 dígitos; nomes de setores (Caixa, Estoque, Depósito, Área de Funcionários).
+- **Aplicação:** relógio de madrugada; troco com cédulas e moedas do Real; "primeiro que vence, primeiro que sai" (prática de reposição); maquininha "travada"; quadro de luz com um botão para religar a energia; termostato em °C; cadeado de 3 dígitos; nomes de setores (Caixa, Estoque, Depósito, Área de Funcionários).
 - **Tela:** minigames e mapa.
-- **Evidência:** [`minigame-troco.png`](evidencias/minigame-troco.png), [`minigame-disjuntores.png`](evidencias/minigame-disjuntores.png), [`minigame-cadeado.png`](evidencias/minigame-cadeado.png).
+- **Evidência:** [`minigame-troco.png`](evidencias/minigame-troco.png), [`quadro-de-luz.png`](evidencias/quadro-de-luz.png), [`minigame-cadeado.png`](evidencias/minigame-cadeado.png).
 - **Verificação:** verificado no navegador; regras do troco/PVPS com testes automatizados.
 
 ### H3 — Controle e liberdade do usuário
@@ -33,7 +33,7 @@ Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design*
 - **Conceito:** mesmas palavras e ações significam a mesma coisa.
 - **Aplicação:** sempre **E** (ou botão amarelo "E") para interagir; Esc sempre fecha/volta/pausa; botão primário rosa, secundário escuro, destrutivo vermelho; todos os minigames com o mesmo modal, título, status e "Depois (Esc)"; ✔/✖/🔒 com o mesmo significado no HUD, conquistas e resultados.
 - **Tela:** todas.
-- **Evidência:** comparar [`minigame-troco.png`](evidencias/minigame-troco.png) e [`minigame-disjuntores.png`](evidencias/minigame-disjuntores.png).
+- **Evidência:** comparar [`minigame-troco.png`](evidencias/minigame-troco.png) e [`quadro-de-luz.png`](evidencias/quadro-de-luz.png).
 - **Verificação:** verificado no navegador.
 
 ### H5 — Prevenção de erros

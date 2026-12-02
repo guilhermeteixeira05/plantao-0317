@@ -6,7 +6,7 @@
     - heading "TAREFAS" [level=2]
     - list:
       - listitem: Atender clientes no caixa 0/3 (pendente)
-      - listitem: "Repor prateleiras 0/2 (pendente) Falta: Limpeza (Gôndola 2), Biscoitos (Gôndola 1)"
+      - listitem: "Repor prateleiras 0/2 (pendente) Falta: Enlatados (Gôndola 3), Higiene (Gôndola 4)"
       - listitem: Limpar sujeiras 0/2 (pendente) Pegue o rodo no balde perto do caixa
       - listitem: Conferir estoque (pendente) Mesa de conferência no Estoque
       - listitem: Achar as chaves (bloqueada até terminar as obrigatórias)
@@ -20,4 +20,4 @@
   - text: "⭐ 0 pts · 🧍 fila: 0 · 😵 2 ❔ clima fictício"
 - log "Mensagens do turno": "03:17 — Seu turno começou. Pode ir para o salão. Dificuldade: Calmo."
 - alert
-- text: "Gôndola 2 — Limpeza: precisa de reposição — pegue o fardo no Estoque"
+- text: "Gôndola 2 — Limpeza: abastecida"

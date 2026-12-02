@@ -63,8 +63,6 @@ const rows = [
   ['Cupom fiscal', '#1a1408', '#f5f0e1'],
   ['Cédula', '#082208', '#b5e3b5'],
   ['Moeda', '#2a1c00', '#f3d27a'],
-  ['Disjuntor LIGADO', '#002410', T.good],
-  ['Disjuntor DESLIGADO', '#ffffff', '#3b2a4a'],
   ['Caixa do estoque', '#1a0e00', '#b07a3c'],
   ['Caixa conferida', '#1a0e00', T.good],
   ['Caixa errada', '#ffffff', '#5a2a2a'],

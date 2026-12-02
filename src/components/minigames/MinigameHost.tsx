@@ -4,15 +4,15 @@ import { Modal } from '../Modal';
 import { ChangeGame } from './ChangeGame';
 import { CardMachineGame, DecisionGame, PadlockGame, ThermostatGame } from './ClosingGames';
 import { FefoGame } from './FefoGame';
-import { LightsOutGame } from './LightsOutGame';
 import { MopGame } from './MopGame';
+import { PowerGame } from './PowerGame';
 import { StockGame } from './StockGame';
 
 const TITLES: Record<MinigameRequest['type'], string> = {
   change: 'Caixa — troco',
   fefo: 'Reposição de prateleira',
   mop: 'Limpeza',
-  lightsOut: 'Quadro de luz',
+  power: 'Quadro de luz',
   stock: 'Conferência de estoque',
   thermostat: 'Termostatos',
   padlock: 'Cadeado da porta da frente',
@@ -33,7 +33,7 @@ export function MinigameHost({ req, showHints, onDone }: { req: MinigameRequest;
       {req.type === 'change' && <ChangeGame req={req} showHints={showHints} onDone={onDone} />}
       {req.type === 'fefo' && <FefoGame req={req} onDone={onDone} />}
       {req.type === 'mop' && <MopGame req={req} onDone={onDone} />}
-      {req.type === 'lightsOut' && <LightsOutGame req={req} showHints={showHints} onDone={onDone} />}
+      {req.type === 'power' && <PowerGame onDone={onDone} />}
       {req.type === 'stock' && <StockGame req={req} onDone={onDone} />}
       {req.type === 'thermostat' && <ThermostatGame req={req} onDone={onDone} />}
       {req.type === 'padlock' && <PadlockGame req={req} onDone={onDone} />}

@@ -7,7 +7,7 @@
 | 1. Planejamento e arquitetura | Estrutura modular (`game/`, `features/`, `services/`…), tipos compartilhados, ponte Phaser↔React |
 | 2. Identidade visual e mapa | Logo neon, paleta, pixel art procedural, mapa com 7 ambientes |
 | 3. Movimentação, colisões, interação | Física Arcade, tração (poças/gelo escorregam), interação contextual por proximidade |
-| 4. Tarefas e minigames | Caixa (troco), reposição (PVPS), limpeza (rodo), energia (disjuntores), conferência (lotes), fechamento (chaves, termostato, cadeado) + maquininha e decisões |
+| 4. Tarefas e minigames | Caixa (troco), reposição (PVPS), limpeza (rodo), energia (botão no quadro de luz), conferência (lotes), fechamento (chaves, termostato, cadeado) + maquininha e decisões |
 | 5. Eventos, ameaças, caos | 12 eventos modulares, 4 ameaças, medidor de caos com 5 faixas |
 | 6. Pontuação, vitória/derrota | 12 parcelas de pontuação, multiplicador, 10 títulos, "Por que perdi?" |
 | 7. Diário, recordes, compartilhamento | Semente por data, links, recordes, histórico, 15 conquistas, Web Share/copiar/PNG |

@@ -1,7 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { createRng } from '../utils/rng';
 import { createChangePuzzle, evaluateChange, minimalPieces } from '../game/minigames/changeMaking';
-import { createBoard, isSolved, press, solve } from '../game/minigames/lightsOut';
 import { createFefo, nextCorrect } from '../game/minigames/fefo';
 import { createMopGrid, isClean, moveMop, wipeAt } from '../game/minigames/mopGrid';
 import { createStockPuzzle } from '../game/minigames/stockCheck';
@@ -38,18 +37,6 @@ describe('Minigame do troco', () => {
       expect(p.changeCents).toBeGreaterThan(0);
       expect(p.changeCents % 5).toBe(0);
       expect(Number.isFinite(minimalPieces(p.changeCents))).toBe(true);
-    }
-  });
-});
-
-describe('Quadro de luz (lights out)', () => {
-  it('todo tabuleiro gerado tem solução e não começa resolvido', () => {
-    for (let s = 0; s < 100; s++) {
-      const b = createBoard(createRng(`lo${s}`), 2 + (s % 4));
-      expect(isSolved(b)).toBe(false);
-      const sol = solve(b)!;
-      expect(sol).not.toBeNull();
-      expect(isSolved(sol.reduce((acc, i) => press(acc, i), b))).toBe(true);
     }
   });
 });

@@ -51,7 +51,6 @@ import {
 import { createChangePuzzle } from '../minigames/changeMaking';
 import { createCardSequence, createPadlockStart, createThermostat } from '../minigames/closing';
 import { createFefo } from '../minigames/fefo';
-import { createBoard } from '../minigames/lightsOut';
 import { createMopGrid } from '../minigames/mopGrid';
 import { createStockPuzzle } from '../minigames/stockCheck';
 import type { MinigameRequest, MinigameResult } from '../minigames/types';
@@ -917,7 +916,7 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
       case 'panel': {
         const ev = this.findEvent('blackout');
         if (!ev) return dis('Quadro de luz funcionando normalmente');
-        return { label: 'Religar os disjuntores do quadro de luz', short: 'Religar', enabled: true, run: () => this.fixPower(ev) };
+        return { label: 'Religar a energia no quadro de luz', short: 'Religar', enabled: true, run: () => this.fixPower(ev) };
       }
       case 'backDoor':
         if (ctrl.closing.backDoor) return dis('Porta dos fundos trancada ✔');
@@ -1271,8 +1270,9 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
   }
 
   private fixPower(ev: ActiveEvent): void {
-    this.openMinigame({ type: 'lightsOut', board: createBoard(this.rng, 2 + Math.min(3, this.difficulty)) }, (r) => {
+    this.openMinigame({ type: 'power' }, (r) => {
       if (r.cancelled || !r.success) return;
+      audio.play('breaker');
       this.ctrl.stats.blackoutsSurvived++;
       this.finishEvent(ev, true, '💡 Energia restaurada! A Sombra se desfez na luz.');
     });
