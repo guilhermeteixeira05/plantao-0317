@@ -6,7 +6,7 @@
 | **Aplicação avaliada** | https://guilhermeteixeira05.github.io/plantao-0317/ (build de produção) e versão local (`npm run dev`) |
 | **Equipe** | Guilherme Pereira Teixeira · Gabriel Pereira · Henrique Araujo Soares · João Luiz da Silva |
 | **Período dos testes** | 30/11/2026 a 02/12/2026 |
-| **Tipo de avaliação** | **Técnica** (ferramentas automáticas, inspeção e partidas automáticas). Os **testes com usuários reais** são registrados à parte em [`testes-usuarios/`](testes-usuarios/) e ainda estão pendentes. |
+| **Tipo de avaliação** | **Técnica** (ferramentas automáticas, inspeção e partidas automáticas). Os **testes com usuários reais** são registrados à parte em [`testes-usuarios/`](testes-usuarios/): 1 rodada informal com 2 participantes foi feita (seção 3.4); o roteiro completo com SUS segue pendente. |
 
 ---
 
@@ -51,7 +51,15 @@ O robô jogou turnos inteiros, do início ao fim, sem atalhos:
 | 4 Pânico | ✅ Vitória às 05:55, 9 s de sobra, caos máx. 76% | Difícil, mas possível |
 | 5 Madrugada Impossível | ✅ Vitória só com **jogador experiente** (05:19, 78 s de sobra); perde no ritmo de jogador comum | Coerente com a proposta da dificuldade |
 
-### 3.3 Site publicado
+### 3.3 Testes com usuários (parcial)
+Rodada **informal** com **2 participantes reais** (familiares de um integrante), registrada em [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md). Não houve tarefas cronometradas nem SUS nesta rodada.
+
+| Relato real | Classificação | Situação |
+|---|---|---|
+| A lógica de religar a energia no quadro de luz era confusa | 3 — grande (H2, H8) | ✅ Corrigido: virou um único botão (problema 13) |
+| "tentei usar mas o microfone não está indo" (o jogo não usa microfone) | 2 — pequeno, a confirmar (H1, H10) | 🔎 Em análise: esperavam voz ou o som não saiu? |
+
+### 3.4 Site publicado
 HTTP 200, partida inicia no computador e no celular emulado, link do desafio diário funciona e **0 erros de console**. A cada envio de código, o GitHub roda os 62 testes antes de publicar.
 
 ## 4. Resultados de acessibilidade
@@ -87,14 +95,15 @@ Detalhes: [`acessibilidade-wcag.md`](acessibilidade-wcag.md) · Evidências: [`e
 | 10 | Atributo ARIA proibido e nome acessível sem o texto visível | axe | Corrigidos | WCAG 4.1.2 e 2.5.3 |
 | 11 | Boneco de posto mais rápido que o jogador | Partida automática | Mais lento + som de aviso | Justiça / H9 |
 | 12 | Madrugada Impossível sem tempo suficiente | Partida automática | Rebalanceada (com o Pânico) | Justiça |
-| 13 | Quebra-cabeça do quadro de luz confuso | Pedido da equipe | Trocado por um único botão | H8 (minimalismo) |
+| 13 | Quebra-cabeça do quadro de luz confuso | Teste com 2 participantes (seção 3.3) | Trocado por um único botão | H8 (minimalismo) |
 
 ## 6. Limitações e pendências
-- **Testes com usuários reais** (5 a 8 pessoas, com SUS): pendentes — cada integrante registra os seus em [`testes-usuarios/`](testes-usuarios/) usando o [modelo](testes-usuarios/MODELO.md). As metas estão na Etapa 2, seção 8.
+- **Testes com usuários reais**: **parcial** — 1 rodada informal com 2 participantes (2 relatos: 1 corrigido, 1 em análise). Falta aplicar o roteiro completo com SUS a 5–8 pessoas; cada integrante registra os seus em [`testes-usuarios/`](testes-usuarios/) usando o [modelo](testes-usuarios/MODELO.md). As metas estão na Etapa 2, seção 8.
+- **Relato do microfone**: confirmar com os participantes o que tentaram fazer.
 - **Leitor de tela usado por uma pessoa** (NVDA/TalkBack): pendente.
 - **Celular físico**: pendente (feito só em emulação).
 - **Firefox**: não automatizável neste computador (a versão do Firefox do Playwright não abre nesta versão do Windows).
 - Ferramentas automáticas encontram parte dos problemas de acessibilidade; por isso **não se afirma conformidade completa** com a WCAG 2.1 AA.
 
 ## 7. Conclusão
-Na avaliação técnica, o jogo cumpre as 10 heurísticas de Nielsen, não apresenta erros nas ferramentas de acessibilidade (axe, HTML_CodeSniffer, WAVE, Lighthouse 100), tem contraste adequado em todas as combinações medidas, funciona em computador, celular emulado e nos motores Chrome, Edge e WebKit, e é jogável e vencível em todas as dificuldades. Os 13 problemas encontrados foram corrigidos. A validação final depende dos testes com usuários reais, que serão incorporados a este relatório.
+Na avaliação técnica, o jogo cumpre as 10 heurísticas de Nielsen, não apresenta erros nas ferramentas de acessibilidade (axe, HTML_CodeSniffer, WAVE, Lighthouse 100), tem contraste adequado em todas as combinações medidas, funciona em computador, celular emulado e nos motores Chrome, Edge e WebKit, e é jogável e vencível em todas as dificuldades. Dos 14 problemas registrados (13 técnicos e de jogo + 1 relato de usuário), 13 foram corrigidos e 1 está em análise (microfone). A validação final depende do roteiro completo com usuários reais e SUS, que será incorporado a este relatório.

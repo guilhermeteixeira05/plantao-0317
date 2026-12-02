@@ -51,7 +51,7 @@ Os jogos de terror cômico cooperativos que viralizaram recentemente resolvem be
 | "Meu celular é pequeno." | Controles que cabem | Joystick + botão E, HUD compacto |
 | "Uso leitor de tela/teclado." | Alternativas acessíveis | HUD e minigames em HTML semântico |
 
-## 6. Personas (hipóteses — NÃO são pessoas reais entrevistadas)
+## 6. Personas (hipóteses — NÃO são pessoas reais entrevistadas; validação parcial na seção 6.1)
 
 ### Persona A — "Bia, 19, estudante que joga no ônibus"
 - **Contexto:** celular intermediário, 40 min de ônibus por dia, internet instável.
@@ -70,6 +70,22 @@ Os jogos de terror cômico cooperativos que viralizaram recentemente resolvem be
 - **Objetivos:** entender o que fazer e participar da brincadeira da família.
 - **Frustrações:** letras pequenas, telas piscando, comandos difíceis.
 - **O que procura:** modo Calmo, texto grande, sustos suaves, redução de efeitos, ajuda clara.
+
+### Persona D — "Thiago, 17, estudante que testa jogos com os irmãos"
+> Nome inspirado nos participantes do teste com usuários; **idade, contexto e hábitos são hipóteses** (não são dados dos participantes).
+- **Contexto:** joga no celular e no computador de casa, costuma testar jogos novos junto com os irmãos e comentar o que achou.
+- **Objetivos:** entender rápido o que fazer, chegar ao fim do turno e comparar a pontuação com os irmãos no desafio diário.
+- **Frustrações:** quebra-cabeças com regra confusa que travam o jogo; recursos que parecem existir mas não respondem (como tentar usar a voz ou não ouvir o som).
+- **O que procura:** mecânicas simples e claras, desafio diário para disputar em família, som funcionando no celular.
+
+### 6.1 Validação parcial (teste real e informal com 2 participantes, até 02/12/2026)
+Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md).
+
+| Hipótese | O que o teste mostrou | Situação |
+|---|---|---|
+| Persona B (Rafael): frustração com **curva de aprendizado longa** | Os dois participantes acharam **confusa** a lógica de religar a energia (quebra-cabeça dos disjuntores) | **Confirmada** → o quebra-cabeça virou um único botão |
+| Persona D (Thiago): frustração com **recursos que não respondem** | Relato literal: "tentei usar mas o microfone não está indo" (o jogo não usa microfone) | **Indício** — falta confirmar se esperavam voz ou se o som não saiu |
+| Demais personas e dores | Não avaliadas nesta rodada (sem tarefas cronometradas e sem SUS) | **Pendente** |
 
 ## 7. Matriz de proposta de valor (Value Proposition Canvas)
 

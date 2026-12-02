@@ -61,7 +61,7 @@ Roteiros executados interagindo com a interface real (cliques/teclas nos minigam
 9. **Contraste:** a dica dos eventos no HUD ficava em 4,497:1 no pior caso. Corrigido (7,24:1).
 10. **Boneco de posto mais rápido que o jogador** no Impossível (até ~175 px/s contra 150). Corrigido (máx. ≈149) + rangido de aviso.
 11. **Madrugada Impossível sem tempo suficiente** (faltavam ~20%). Rebalanceada junto com o Pânico (seção 4).
-12. **Quadro de luz simplificado (pedido do grupo, 02/12/2026):** o quebra-cabeça de 9 disjuntores foi trocado por um único botão "Religar a energia". O apagão continua perigoso por causa da Sombra e da caminhada até o Depósito.
+12. **Quadro de luz simplificado (apontado por 2 participantes reais; ver `testes-usuarios/guilherme.md`, 02/12/2026):** o quebra-cabeça de 9 disjuntores foi trocado por um único botão "Religar a energia". O apagão continua perigoso por causa da Sombra e da caminhada até o Depósito.
 
 ## 4. Partidas automáticas completas (robô jogador) — `npm run partida -- <1-5>`
 
