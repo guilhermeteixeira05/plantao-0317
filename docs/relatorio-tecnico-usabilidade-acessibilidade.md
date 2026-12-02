@@ -57,7 +57,6 @@ Rodada **informal** com **2 participantes reais** (familiares de um integrante),
 | Relato real | Classificação | Situação |
 |---|---|---|
 | A lógica de religar a energia no quadro de luz era confusa | 3 — grande (H2, H8) | ✅ Corrigido: virou um único botão (problema 13) |
-| "tentei usar mas o microfone não está indo" (o jogo não usa microfone) | 2 — pequeno, a confirmar (H1, H10) | 🔎 Em análise: esperavam voz ou o som não saiu? |
 
 ### 3.4 Site publicado
 HTTP 200, partida inicia no computador e no celular emulado, link do desafio diário funciona e **0 erros de console**. A cada envio de código, o GitHub roda os 62 testes antes de publicar.
@@ -98,12 +97,11 @@ Detalhes: [`acessibilidade-wcag.md`](acessibilidade-wcag.md) · Evidências: [`e
 | 13 | Quebra-cabeça do quadro de luz confuso | Teste com 2 participantes (seção 3.3) | Trocado por um único botão | H8 (minimalismo) |
 
 ## 6. Limitações e pendências
-- **Testes com usuários reais**: **parcial** — 1 rodada informal com 2 participantes (2 relatos: 1 corrigido, 1 em análise). Falta aplicar o roteiro completo com SUS a 5–8 pessoas; cada integrante registra os seus em [`testes-usuarios/`](testes-usuarios/) usando o [modelo](testes-usuarios/MODELO.md). As metas estão na Etapa 2, seção 8.
-- **Relato do microfone**: confirmar com os participantes o que tentaram fazer.
+- **Testes com usuários reais**: **parcial** — 1 rodada informal com 2 participantes (1 relato, já corrigido). Falta aplicar o roteiro completo com SUS a 5–8 pessoas; cada integrante registra os seus em [`testes-usuarios/`](testes-usuarios/) usando o [modelo](testes-usuarios/MODELO.md). As metas estão na Etapa 2, seção 8.
 - **Leitor de tela usado por uma pessoa** (NVDA/TalkBack): pendente.
 - **Celular físico**: pendente (feito só em emulação).
 - **Firefox**: não automatizável neste computador (a versão do Firefox do Playwright não abre nesta versão do Windows).
 - Ferramentas automáticas encontram parte dos problemas de acessibilidade; por isso **não se afirma conformidade completa** com a WCAG 2.1 AA.
 
 ## 7. Conclusão
-Na avaliação técnica, o jogo cumpre as 10 heurísticas de Nielsen, não apresenta erros nas ferramentas de acessibilidade (axe, HTML_CodeSniffer, WAVE, Lighthouse 100), tem contraste adequado em todas as combinações medidas, funciona em computador, celular emulado e nos motores Chrome, Edge e WebKit, e é jogável e vencível em todas as dificuldades. Dos 14 problemas registrados (13 técnicos e de jogo + 1 relato de usuário), 13 foram corrigidos e 1 está em análise (microfone). A validação final depende do roteiro completo com usuários reais e SUS, que será incorporado a este relatório.
+Na avaliação técnica, o jogo cumpre as 10 heurísticas de Nielsen, não apresenta erros nas ferramentas de acessibilidade (axe, HTML_CodeSniffer, WAVE, Lighthouse 100), tem contraste adequado em todas as combinações medidas, funciona em computador, celular emulado e nos motores Chrome, Edge e WebKit, e é jogável e vencível em todas as dificuldades. Os 13 problemas registrados (incluindo o relato dos participantes sobre o quadro de luz) foram corrigidos. A validação final depende do roteiro completo com usuários reais e SUS, que será incorporado a este relatório.

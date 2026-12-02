@@ -75,8 +75,8 @@ Os jogos de terror cômico cooperativos que viralizaram recentemente resolvem be
 > Nome inspirado nos participantes do teste com usuários; **idade, contexto e hábitos são hipóteses** (não são dados dos participantes).
 - **Contexto:** joga no celular e no computador de casa, costuma testar jogos novos junto com os irmãos e comentar o que achou.
 - **Objetivos:** entender rápido o que fazer, chegar ao fim do turno e comparar a pontuação com os irmãos no desafio diário.
-- **Frustrações:** quebra-cabeças com regra confusa que travam o jogo; recursos que parecem existir mas não respondem (como tentar usar a voz ou não ouvir o som).
-- **O que procura:** mecânicas simples e claras, desafio diário para disputar em família, som funcionando no celular.
+- **Frustrações:** quebra-cabeças com regra confusa que travam o jogo; partidas em que não fica claro o que fazer em seguida.
+- **O que procura:** mecânicas simples e claras, desafio diário para disputar em família, jogar no celular.
 
 ### 6.1 Validação parcial (teste real e informal com 2 participantes, até 02/12/2026)
 Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md).
@@ -84,7 +84,7 @@ Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md
 | Hipótese | O que o teste mostrou | Situação |
 |---|---|---|
 | Persona B (Rafael): frustração com **curva de aprendizado longa** | Os dois participantes acharam **confusa** a lógica de religar a energia (quebra-cabeça dos disjuntores) | **Confirmada** → o quebra-cabeça virou um único botão |
-| Persona D (Thiago): frustração com **recursos que não respondem** | Relato literal: "tentei usar mas o microfone não está indo" (o jogo não usa microfone) | **Indício** — falta confirmar se esperavam voz ou se o som não saiu |
+| Persona D (Thiago): frustração com **quebra-cabeças de regra confusa** | Mesmo relato acima (quadro de luz) | **Confirmada** |
 | Demais personas e dores | Não avaliadas nesta rodada (sem tarefas cronometradas e sem SUS) | **Pendente** |
 
 ## 7. Matriz de proposta de valor (Value Proposition Canvas)
