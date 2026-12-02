@@ -6,13 +6,10 @@ Tudo o que dava para fazer por computador já está pronto: jogo, testes automá
 
 ---
 
-## 1. Publicação (se ainda não estiver no ar)
-- [ ] Fazer login no GitHub no terminal (uma vez): `gh auth login --web --scopes workflow`.
-- [ ] Rodar o roteiro que cria o repositório, envia o código e ativa o GitHub Pages:
-  ```powershell
-  powershell -ExecutionPolicy Bypass -File scripts\publicar.ps1
-  ```
-  No final ele mostra a URL do jogo (`https://SEU-USUARIO.github.io/plantao-0317/`).
+## 1. Publicação ✅ feita
+- Jogo no ar: **https://guilhermeteixeira05.github.io/plantao-0317/**
+- Repositório: https://github.com/guilhermeteixeira05/plantao-0317
+- A cada novo push na `main`, o GitHub roda os testes e republica sozinho.
 
 ## 2. Commits reais de cada integrante
 - [ ] Convidar os outros integrantes no repositório: **Settings → Collaborators → Add people**.

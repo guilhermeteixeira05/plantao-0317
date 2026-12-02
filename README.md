@@ -6,6 +6,10 @@ Jogo indie web de **terror cômico** em um mercadinho brasileiro 24 horas. Você
 
 Projeto A3 · React + TypeScript + Vite + Phaser 3 · Open-Meteo · LocalStorage
 
+## ▶ Jogar agora: **https://guilhermeteixeira05.github.io/plantao-0317/**
+
+Desafio do dia (mesmo turno para todos): `https://guilhermeteixeira05.github.io/plantao-0317/?desafio=AAAA-MM-DD` · Repositório: https://github.com/guilhermeteixeira05/plantao-0317
+
 ![Menu do jogo](docs/evidencias/menu-desktop.png)
 
 ---
@@ -95,6 +99,8 @@ npm run partida -- 3 # robô joga um turno inteiro na dificuldade 3 (use --video
 Resultados (axe e HTML_CodeSniffer: 0 erros; Lighthouse mobile: Acessibilidade 100; 3 motores de navegador; partidas automáticas): [docs/evidencias-testes.md](docs/evidencias-testes.md).
 
 ## Deploy
+Publicado em **https://guilhermeteixeira05.github.io/plantao-0317/** (GitHub Pages, publicado em 01/12/2026).
+
 - **GitHub Pages (automático):** depois de `gh auth login --web --scopes workflow`, rode `powershell -ExecutionPolicy Bypass -File scripts\publicar.ps1` — cria o repositório, envia o código, ativa o Pages e mostra a URL. O workflow `.github/workflows/deploy-pages.yml` testa, compila e publica a cada push na `main`.
 - **Netlify/Vercel:** build `npm run build`, pasta `dist`.
 Detalhes: [docs/etapa-4-implementacao-testes-deploy.md](docs/etapa-4-implementacao-testes-deploy.md).

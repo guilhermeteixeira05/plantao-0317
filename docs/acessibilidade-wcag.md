@@ -57,6 +57,13 @@ O Phaser desenha num `<canvas>`, que não é acessível por si só. Por isso:
 
 Relatório completo: [`evidencias/lighthouse-menu.report.html`](evidencias/lighthouse-menu.report.html).
 
+### 3.2.1 No site publicado (01/12/2026) — https://guilhermeteixeira05.github.io/plantao-0317/
+
+| Ferramenta | Resultado |
+|---|---|
+| **WAVE** (WebAIM, relatório online) | **0 erros · 0 erros de contraste · AIM Score 10/10** · 1 alerta: elemento `<noscript>` (mensagem para quem está sem JavaScript — esperado) · 8 recursos de acessibilidade · 13 atributos ARIA |
+| **Lighthouse 12.6.1** (mobile) | Desempenho **99** · Acessibilidade **100** · Boas práticas **100** · SEO **100** — [relatório](evidencias/lighthouse-publicado.report.html) |
+
 ### 3.3 Testes automatizados de componentes (jsdom + axe, sem a regra de contraste)
 Minigame do caixa, quadro de luz, diálogo de confirmação e tela de configurações: 0 violações. Ver [`evidencias-testes.md`](evidencias-testes.md).
 

@@ -62,8 +62,8 @@ Roteiro em [`roteiro-apresentacao.md`](roteiro-apresentacao.md). Base pronta: `n
 
 | Entrega exigida | Situação |
 |---|---|
-| Aplicação hospedada e funcional | Pronta para publicar com `scripts\publicar.ps1` (só falta o login no GitHub) |
-| Repositório Git com código completo | Mesmo roteiro cria o repositório e envia o código |
+| Aplicação hospedada e funcional | ✅ https://guilhermeteixeira05.github.io/plantao-0317/ |
+| Repositório Git com código completo | ✅ https://github.com/guilhermeteixeira05/plantao-0317 |
 | README e instruções de execução | ✅ `README.md` |
 | Histórico de commits real da equipe | ⏳ Cada integrante faz os próprios commits (seção 4) |
 | Relatório técnico de usabilidade e acessibilidade | ✅ `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`; faltam só os testes com pessoas reais |

@@ -2,7 +2,7 @@
 
 Data da sessão de testes: **30/11/2026**. Ambiente: Windows 11, Node 26.13.1, npm 11.20.0, Vite 6.4.6, Phaser 3.90.0, React 18.3.1, Vitest 3.2.7, axe-core 4.14.1, Lighthouse 12.6.1, Chrome (navegador do sistema).
 
-> Tudo nesta página foi realmente executado. O que só pessoas podem testar está na seção 9.
+> Tudo nesta página foi realmente executado. O que só pessoas podem testar está na seção 10.
 
 ## 1. Build e verificação de tipos
 - `npm run build` (= `tsc -b && vite build`): **sucesso**, sem erros de tipo. Saída completa: [`evidencias/build-saida.txt`](evidencias/build-saida.txt).
@@ -134,7 +134,15 @@ Desempenho 95 · Acessibilidade 100 · Boas práticas 100 · SEO 91 (depois diss
 | Vitória · derrota explicada · cartão de compartilhamento | [`vitoria.png`](evidencias/vitoria.png) · [`por-que-perdi.png`](evidencias/por-que-perdi.png) · [`cartao-compartilhamento.png`](evidencias/cartao-compartilhamento.png) |
 | Celular em pé e deitado (com e sem a lista de tarefas) | [`hud-celular-em-pe.png`](evidencias/hud-celular-em-pe.png) · [`hud-celular-em-pe-tarefas-abertas.png`](evidencias/hud-celular-em-pe-tarefas-abertas.png) · [`hud-celular-deitado.png`](evidencias/hud-celular-deitado.png) · [`hud-celular-deitado-tarefas-abertas.png`](evidencias/hud-celular-deitado-tarefas-abertas.png) |
 
-## 9. O que só pessoas podem testar
+## 9. Site publicado (01/12/2026)
+
+- **URL:** https://guilhermeteixeira05.github.io/plantao-0317/ · **Repositório:** https://github.com/guilhermeteixeira05/plantao-0317
+- **Publicação automática (GitHub Actions):** `npm ci` → **62 testes passaram no servidor do GitHub** → build → deploy no GitHub Pages ✅.
+- **Conferência do site no ar** (`node scripts/verificar-publicado.mjs`): computador e celular emulado → HTTP 200, partida inicia (canvas + HUD), joystick presente no celular, link do desafio diário abre o convite, **0 erros de console**. Capturas: [`publicado-computador.png`](evidencias/publicado-computador.png), [`publicado-celular.png`](evidencias/publicado-celular.png).
+- **WAVE:** 0 erros, 0 erros de contraste, AIM Score 10/10 (1 alerta esperado: `<noscript>`).
+- **Lighthouse (mobile):** Desempenho 99 · Acessibilidade 100 · Boas práticas 100 · SEO 100 — [relatório](evidencias/lighthouse-publicado.report.html).
+
+## 10. O que só pessoas podem testar
 - **Testes de usabilidade com usuários reais** (roteiro em [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md)).
 - **Leitor de tela** usado por uma pessoa (NVDA/TalkBack) em uma partida completa.
 - **Celular físico** (aqui foi emulado) e, se quiserem, Firefox instalado.
