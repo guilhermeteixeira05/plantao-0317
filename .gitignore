@@ -1,0 +1,10 @@
+node_modules
+dist
+coverage
+*.log
+.DS_Store
+.vite
+tsconfig.tsbuildinfo
+.claude/
+# Vídeos gravados para a apresentação (arquivos grandes, ficam só no computador)
+apresentacao/

@@ -1,0 +1,70 @@
+# Etapa 4 — Desenvolvimento funcional, testes e deploy
+
+## 1. O que foi desenvolvido
+
+| Fase | Entrega |
+|---|---|
+| 1. Planejamento e arquitetura | Estrutura modular (`game/`, `features/`, `services/`…), tipos compartilhados, ponte Phaser↔React |
+| 2. Identidade visual e mapa | Logo neon, paleta, pixel art procedural, mapa com 7 ambientes |
+| 3. Movimentação, colisões, interação | Física Arcade, tração (poças/gelo escorregam), interação contextual por proximidade |
+| 4. Tarefas e minigames | Caixa (troco), reposição (PVPS), limpeza (rodo), energia (disjuntores), conferência (lotes), fechamento (chaves, termostato, cadeado) + maquininha e decisões |
+| 5. Eventos, ameaças, caos | 12 eventos modulares, 4 ameaças, medidor de caos com 5 faixas |
+| 6. Pontuação, vitória/derrota | 12 parcelas de pontuação, multiplicador, 10 títulos, "Por que perdi?" |
+| 7. Diário, recordes, compartilhamento | Semente por data, links, recordes, histórico, 15 conquistas, Web Share/copiar/PNG |
+| 8. API e persistência | Open-Meteo com cache/offline; LocalStorage versionado |
+| 9. Responsividade e acessibilidade | Toque, HUD compacto, alto contraste, texto maior, reduzir efeitos, sustos suaves |
+| 10. Testes, correções, documentação | 62 testes, auditorias axe/Lighthouse, 7 bugs corrigidos, esta pasta `docs/` |
+
+Detalhes técnicos: [`arquitetura.md`](arquitetura.md). Resultados: [`evidencias-testes.md`](evidencias-testes.md).
+
+## 2. Como rodar e testar
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm test           # 62 testes
+npm run build      # gera dist/
+npm run preview    # serve dist/ em http://localhost:4173
+```
+
+## 3. Deploy
+
+O `vite.config.ts` usa `base: './'`, então o `dist/` funciona em qualquer subcaminho.
+
+### Opção A — GitHub Pages (automático, recomendado)
+1. Login no GitHub uma vez: `gh auth login --web --scopes workflow` (GitHub CLI).
+2. Rodar `powershell -ExecutionPolicy Bypass -File scripts\publicar.ps1`. O roteiro:
+   - cria o repositório público `plantao-0317` na conta logada;
+   - faz o primeiro commit com o usuário dessa conta (e-mail anônimo `noreply` do GitHub);
+   - ativa o GitHub Pages com publicação por GitHub Actions;
+   - envia o código e acompanha o workflow [`.github/workflows/deploy-pages.yml`](../.github/workflows/deploy-pages.yml) (testes → build → publicação);
+   - mostra a URL final: `https://<usuario>.github.io/plantao-0317/`.
+3. A cada novo push na `main`, o site é testado e republicado sozinho.
+
+### Opção B — Netlify ou Vercel
+- Importar o repositório; comando de build `npm run build`; pasta de saída `dist`; Node 20 ou superior.
+
+## 4. Git — histórico de commits real da equipe
+
+O primeiro commit é feito pela conta de quem publicou e registra que a versão inicial foi gerada com auxílio do Claude Code. Depois disso, **cada integrante commita o próprio trabalho**, com o próprio usuário do Git:
+
+1. Convidar os colegas: **Settings → Collaborators → Add people**.
+2. Cada pessoa cria uma branch para a tarefa que vai fazer: `git checkout -b feature/nome-da-tarefa`.
+3. Commits pequenos e descritivos (ex.: `docs: resultados do teste com usuários`, `fix: ajuste apontado no teste`).
+4. Pull Request revisado por outro integrante antes de juntar na `main`.
+
+Tarefas que geram commits legítimos de cada integrante: resultados dos testes com usuários e da nota SUS, personas atualizadas, resultado do teste com leitor de tela e no celular físico, ajustes que os testes apontarem.
+
+## 5. Vídeo (até 10 minutos)
+Roteiro em [`roteiro-apresentacao.md`](roteiro-apresentacao.md). Base pronta: `npm run partida -- 1 --video` grava uma partida inteira jogada pelo robô (arquivo em `apresentacao/`, fora do Git) — a equipe narra por cima ou grava ao vivo.
+
+## 6. Requisitos do professor × situação
+
+| Entrega exigida | Situação |
+|---|---|
+| Aplicação hospedada e funcional | Pronta para publicar com `scripts\publicar.ps1` (só falta o login no GitHub) |
+| Repositório Git com código completo | Mesmo roteiro cria o repositório e envia o código |
+| README e instruções de execução | ✅ `README.md` |
+| Histórico de commits real da equipe | ⏳ Cada integrante faz os próprios commits (seção 4) |
+| Relatório técnico de usabilidade e acessibilidade | ✅ `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`; faltam só os testes com pessoas reais |
+| Vídeo de até 10 min | ⏳ Roteiro e vídeo-base da partida prontos; narração pela equipe |

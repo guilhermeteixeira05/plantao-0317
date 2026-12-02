@@ -1,0 +1,64 @@
+📸 menu-desktop.png
+🔎 HTML_CodeSniffer WCAG2AA — Menu: 0 erro(s), 9 aviso(s) para revisão manual
+♿ árvore de acessibilidade salva: arvore-aria-menu.txt
+📸 como-jogar.png
+🔎 HTML_CodeSniffer WCAG2AA — Como jogar: 0 erro(s), 4 aviso(s) para revisão manual
+📸 recordes-vazio.png
+🔎 HTML_CodeSniffer WCAG2AA — Recordes: 0 erro(s), 3 aviso(s) para revisão manual
+📸 conquistas.png
+🔎 HTML_CodeSniffer WCAG2AA — Conquistas: 0 erro(s), 19 aviso(s) para revisão manual
+📸 configuracoes.png
+🔎 HTML_CodeSniffer WCAG2AA — Configurações: 0 erro(s), 6 aviso(s) para revisão manual
+📸 confirmar-apagar.png
+📸 clima-recife.png
+🌦️ clima real: 🌦️ Recife, Brasil: garoa | Temperatura: 27.4 °C | Precipitação: 0.03 mm | Vento: 12 km/h | Fonte: dados reais consultados agora · 22:58
+🔎 HTML_CodeSniffer WCAG2AA — Clima: a ferramenta falhou internamente (Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'replace')); tela coberta pelo axe
+🪓 axe — Clima: 0 violação(ões) 
+📸 clima-erro-offline.png
+📴 sem internet: ⚠ Sem conexão com a internet. O jogo continua funcionando normalmente.
+📸 hud-partida.png
+🪓 axe — HUD da partida: 0 violação(ões) 
+🔎 HTML_CodeSniffer WCAG2AA — HUD da partida: 0 erro(s), 43 aviso(s) para revisão manual
+♿ árvore de acessibilidade salva: arvore-aria-hud.txt
+📸 fechamento-bloqueado.png
+📸 minigame-troco.png
+🪓 axe — Minigame do troco: 0 violação(ões) 
+♿ árvore de acessibilidade salva: arvore-aria-minigame-troco.txt
+📸 minigame-maquininha.png
+📸 apagao-lanterna.png
+📸 minigame-disjuntores.png
+📸 pausa.png
+🪓 axe — Pausa: 0 violação(ões) 
+📸 minigame-cadeado.png
+📸 vitoria.png
+🪓 axe — Resultado (vitória): 0 violação(ões) 
+🔎 HTML_CodeSniffer WCAG2AA — Resultado (vitória): 0 erro(s), 3 aviso(s) para revisão manual
+📸 cartao-compartilhamento.png (imagem gerada pelo próprio jogo)
+📝 texto de compartilhamento:
+🏪 PLANTÃO 03:17 — Calmo
+🔒 Fechei a loja às 03:22
+🧹 Tarefas 8/8 · 🧾 Clientes 3 · 🌀 Caos máx. 5%
+Eventos: ⚡✅
+🏆 "Funcionário do Mês" — 2.253 pts
+Jogue o mesmo turno: http://localhost:5173/?semente=SKTZV3&dif=1
+📸 por-que-perdi.png
+📸 recordes.png
+📸 alto-contraste-texto-grande.png
+🪓 axe — Menu em alto contraste + texto 130%: 0 violação(ões) 
+📸 menu-celular.png
+📱 390×844: rolagem horizontal no menu = nenhuma ✅
+🕹️ joystick (em-pe): personagem andou 88px
+📸 hud-celular-em-pe.png
+📱 controles de toque sobre o HUD (em-pe): não ✅
+📱 controles sobre o HUD com a lista de tarefas aberta (em-pe): não ✅
+📸 hud-celular-em-pe-tarefas-abertas.png
+📱 844×390: rolagem horizontal no menu = nenhuma ✅
+🕹️ joystick (deitado): personagem andou 84px
+📸 hud-celular-deitado.png
+📱 controles de toque sobre o HUD (deitado): não ✅
+📱 controles sobre o HUD com a lista de tarefas aberta (deitado): não ✅
+📸 hud-celular-deitado-tarefas-abertas.png
+🔍 zoom 200% — Menu: rolagem horizontal = nenhuma ✅
+📸 zoom-200-menu.png
+🔍 zoom 200% — Configurações: rolagem horizontal = nenhuma ✅
+🔍 zoom 200% — Como jogar: rolagem horizontal = nenhuma ✅

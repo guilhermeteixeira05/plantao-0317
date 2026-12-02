@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Arial, sans-serif" font-size="13" role="img" aria-label="Wireframe de baixa fidelidade: tela de jogo com HUD">
+  <rect width="800" height="520" fill="#fff"/>
+  <text x="16" y="20" font-size="12" fill="#666">WF-02 · Partida (desktop) · canvas Phaser + HUD em HTML</text>
+  <rect x="16" y="30" width="768" height="474" fill="#e9e9e9" stroke="#333"/>
+  <text x="400" y="290" text-anchor="middle" fill="#888" font-size="16">[ MAPA TOP-DOWN DO MERCADINHO — canvas ]</text>
+  <circle cx="400" cy="250" r="10" fill="#999"/><text x="416" y="254" fill="#666">jogador + cone da lanterna</text>
+  <rect x="28" y="42" width="210" height="70" fill="#fff" stroke="#333"/>
+  <text x="38" y="66" font-weight="bold" font-size="18">03:17</text>
+  <text x="38" y="84" fill="#555">Fim às 06:00 · tempo real restante</text>
+  <text x="38" y="102" fill="#555">📍 zona atual · 🖐 item na mão</text>
+  <rect x="28" y="120" width="210" height="190" fill="#fff" stroke="#333"/>
+  <text x="38" y="140" font-weight="bold">TAREFAS</text>
+  <text x="38" y="162">☐ Atender clientes 1/4</text>
+  <text x="38" y="182">☑ Repor prateleiras 2/2</text>
+  <text x="38" y="202">☐ Limpar sujeiras 1/3</text>
+  <text x="38" y="222">☐ Conferir estoque</text>
+  <text x="38" y="246" fill="#888">🔒 Achar chaves · Geladeiras</text>
+  <text x="38" y="266" fill="#888">🔒 Porta dos fundos</text>
+  <text x="38" y="286" fill="#888">🔒 Porta da frente</text>
+  <rect x="640" y="42" width="44" height="40" fill="#fff" stroke="#333"/><text x="662" y="67" text-anchor="middle">📋</text>
+  <rect x="692" y="42" width="80" height="40" fill="#fff" stroke="#333"/><text x="732" y="67" text-anchor="middle">⏸ Pausa</text>
+  <rect x="560" y="90" width="212" height="46" fill="#fff" stroke="#333"/>
+  <text x="570" y="108">CAOS  😐 Esquisito 32%</text>
+  <rect x="570" y="116" width="192" height="12" fill="none" stroke="#333"/><rect x="570" y="116" width="62" height="12" fill="#999"/>
+  <rect x="560" y="144" width="212" height="26" fill="#fff" stroke="#333"/><text x="570" y="162" fill="#555">⭐ pontos · fila · desmaios · clima</text>
+  <rect x="560" y="178" width="212" height="56" fill="#fff" stroke="#333" stroke-width="3"/>
+  <text x="570" y="198" font-weight="bold">⚠ Evento ativo</text><text x="570" y="220" fill="#555">o que fazer (dica)</text>
+  <rect x="250" y="400" width="300" height="44" fill="#fff" stroke="#333"/><text x="400" y="427" text-anchor="middle">mensagens (toasts, aria-live)</text>
+  <rect x="230" y="456" width="340" height="36" fill="#fff" stroke="#333" stroke-width="2"/><text x="400" y="479" text-anchor="middle">[E] Atender Dona Cida no caixa</text>
+</svg>

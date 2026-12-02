@@ -1,0 +1,63 @@
+[
+  {
+    "navegador": "Chrome",
+    "versao": "158.0.8127.38",
+    "checks": {
+      "menu carrega": true,
+      "partida inicia": true,
+      "renderizador": "WebGL",
+      "anda com teclado": true,
+      "relógio anda": true,
+      "interage com E (pega o rodo)": true,
+      "minigame de limpeza conclui": true,
+      "pausa congela o relógio": true,
+      "tela de resultado + cartão PNG": true,
+      "salvou recordes (LocalStorage)": true
+    },
+    "erros": []
+  },
+  {
+    "navegador": "Edge",
+    "versao": "158.0.4370.45",
+    "checks": {
+      "menu carrega": true,
+      "partida inicia": true,
+      "renderizador": "WebGL",
+      "anda com teclado": true,
+      "relógio anda": true,
+      "interage com E (pega o rodo)": true,
+      "minigame de limpeza conclui": true,
+      "pausa congela o relógio": true,
+      "tela de resultado + cartão PNG": true,
+      "salvou recordes (LocalStorage)": true
+    },
+    "erros": []
+  },
+  {
+    "navegador": "WebKit (Safari)",
+    "versao": "27.2",
+    "checks": {
+      "menu carrega": true,
+      "partida inicia": true,
+      "renderizador": "WebGL",
+      "anda com teclado": true,
+      "relógio anda": true,
+      "interage com E (pega o rodo)": true,
+      "minigame de limpeza conclui": true,
+      "pausa congela o relógio": true,
+      "tela de resultado + cartão PNG": true,
+      "salvou recordes (LocalStorage)": true
+    },
+    "erros": [
+      "Error: Framebuffer status: Incomplete Attachment"
+    ]
+  },
+  {
+    "navegador": "Firefox",
+    "versao": "",
+    "checks": {},
+    "erros": [
+      "FALHA NO ROTEIRO: Error: browserType.launch: spawn UNKNOWN"
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+PLANTÃO 03:17: jogo, testes e documentação do Projeto A3
+
+Versão inicial do jogo (React + TypeScript + Vite + Phaser 3), com
+integração Open-Meteo, persistência em LocalStorage, 62 testes
+automatizados, roteiros de evidência e a documentação das etapas 1 a 4.
+Gerada com auxílio do Claude Code.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

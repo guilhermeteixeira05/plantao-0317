@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" font-family="Arial, sans-serif" font-size="13" role="img" aria-label="Wireframe de baixa fidelidade: minigame do caixa">
+  <rect width="640" height="520" fill="#fff"/>
+  <text x="16" y="20" font-size="12" fill="#666">WF-03 · Minigame (diálogo modal HTML sobre o canvas)</text>
+  <rect x="60" y="34" width="520" height="470" fill="#f7f7f7" stroke="#333" stroke-width="2"/>
+  <text x="80" y="62" font-weight="bold" font-size="16">Caixa — troco</text>
+  <rect x="80" y="74" width="480" height="34" fill="#fff" stroke="#333"/><text x="92" y="96">Cliente: "Boa noite! Só isso aqui."</text>
+  <rect x="80" y="116" width="480" height="96" fill="#fff" stroke="#333"/>
+  <text x="92" y="138">Pão de forma ............ R$ 7,90</text>
+  <text x="92" y="158">Café 250 g .............. R$ 12,50</text>
+  <text x="92" y="182" font-weight="bold">TOTAL ................... R$ 20,40</text>
+  <text x="92" y="202">Cliente pagou ........... R$ 50,00</text>
+  <text x="80" y="236">Troco montado: R$ 0,00 (0 peças)   ← aria-live</text>
+  <g fill="#fff" stroke="#333">
+    <rect x="80" y="248" width="88" height="44"/><rect x="176" y="248" width="88" height="44"/><rect x="272" y="248" width="88" height="44"/><rect x="368" y="248" width="88" height="44"/><rect x="464" y="248" width="88" height="44"/>
+    <rect x="80" y="300" width="88" height="44" rx="22"/><rect x="176" y="300" width="88" height="44" rx="22"/><rect x="272" y="300" width="88" height="44" rx="22"/><rect x="368" y="300" width="88" height="44" rx="22"/><rect x="464" y="300" width="88" height="44" rx="22"/>
+  </g>
+  <text x="124" y="275" text-anchor="middle">R$50</text><text x="220" y="275" text-anchor="middle">R$20</text><text x="316" y="275" text-anchor="middle">R$10</text><text x="412" y="275" text-anchor="middle">R$5</text><text x="508" y="275" text-anchor="middle">R$2</text>
+  <text x="124" y="327" text-anchor="middle">R$1</text><text x="220" y="327" text-anchor="middle">50¢</text><text x="316" y="327" text-anchor="middle">25¢</text><text x="412" y="327" text-anchor="middle">10¢</text><text x="508" y="327" text-anchor="middle">5¢</text>
+  <rect x="80" y="356" width="480" height="30" fill="#fff" stroke="#999" stroke-dasharray="3 3"/><text x="92" y="376" fill="#777">mensagem de erro/acerto (role=status)</text>
+  <g fill="#fff" stroke="#333">
+    <rect x="80" y="404" width="100" height="40"/><rect x="190" y="404" width="100" height="40"/><rect x="300" y="404" width="90" height="40"/>
+  </g>
+  <rect x="400" y="404" width="160" height="40" fill="#ccc" stroke="#333"/>
+  <text x="130" y="429" text-anchor="middle">Depois (Esc)</text><text x="240" y="429" text-anchor="middle">Desfazer</text><text x="345" y="429" text-anchor="middle">Limpar</text><text x="480" y="429" text-anchor="middle">Entregar troco</text>
+  <text x="80" y="476" fill="#777">⏱ O relógio continua; as ameaças ficam paradas.</text>
+</svg>

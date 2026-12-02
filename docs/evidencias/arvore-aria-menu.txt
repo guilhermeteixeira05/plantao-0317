@@ -1,0 +1,52 @@
+- main:
+  - heading "PLANTÃO 03:17" [level=1]
+  - paragraph: FECHA ESSA LOJA!
+  - paragraph: “Você só precisa terminar seu turno. O problema é que os clientes não são normais.”
+  - region "📅 Desafio diário — 30/11/2026":
+    - heading "📅 Desafio diário — 30/11/2026" [level=2]
+    - paragraph: Mesma sequência de eventos para todo mundo hoje · dificuldade Estranho.
+    - paragraph: "Código do turno: P317-20261130"
+    - button "Jogar o desafio de hoje"
+    - button "🔗 Copiar link"
+    - status
+  - region "🎲 Turno livre":
+    - heading "🎲 Turno livre" [level=2]
+    - group "Escolha a dificuldade:":
+      - text: "Escolha a dificuldade:"
+      - radio "1. Calmo Só uns barulhinhos. Ideal para o primeiro plantão. · 6 min · 5 eventos"
+      - strong: 1. Calmo
+      - text: Só uns barulhinhos. Ideal para o primeiro plantão. · 6 min · 5 eventos
+      - radio "2. Estranho O mascote parece ter se mexido. Parece. · 5.8 min · 7 eventos" [checked]
+      - strong: 2. Estranho
+      - text: O mascote parece ter se mexido. Parece. · 5.8 min · 7 eventos
+      - radio "3. Caótico Tudo acontece ao mesmo tempo. Inclusive o que não devia. · 5.5 min · 9 eventos"
+      - strong: 3. Caótico
+      - text: Tudo acontece ao mesmo tempo. Inclusive o que não devia. · 5.5 min · 9 eventos
+      - radio "4. Pânico O freezer tem planos. O telefone também. · 5.3 min · 10 eventos"
+      - strong: 4. Pânico
+      - text: O freezer tem planos. O telefone também. · 5.3 min · 10 eventos
+      - radio "5. Madrugada Impossível Ninguém fecha essa loja. Prove o contrário. · 5.3 min · 11 eventos"
+      - strong: 5. Madrugada Impossível
+      - text: Ninguém fecha essa loja. Prove o contrário. · 5.3 min · 11 eventos
+    - button "▶ Começar meu primeiro plantão"
+    - text: Jogar o código de um amigo
+    - textbox "Jogar o código de um amigo":
+      - /placeholder: "Ex.: K7QZP3"
+    - button "Jogar"
+    - text: Usa a dificuldade selecionada acima. Links de amigos já trazem a dificuldade certa.
+    - alert
+  - navigation "Menu principal":
+    - button "❓ Como jogar"
+    - button "🏆 Recordes e histórico"
+    - button "🎖️ Conquistas (0)"
+    - button "⚙️ Configurações e acessibilidade"
+    - button "🌦️ Clima da sua cidade"
+    - paragraph: Clima fictício (nenhuma cidade escolhida)
+    - term: Melhor pontuação
+    - definition: 0 pts
+    - term: Turnos vencidos
+    - definition: 0 de 0
+    - paragraph: "Controles: WASD/setas para andar · E interagir · Shift andar em silêncio · Esc pausar."
+  - text: Jogo original do Projeto A3 · pixel art e sons gerados por código ·
+  - 'link "Dados meteorológicos: Open-Meteo.com (CC BY 4.0)"':
+    - /url: https://open-meteo.com/

@@ -1,0 +1,24 @@
+- dialog "Caixa — troco":
+  - heading "Caixa — troco" [level=2]
+  - text: "Dona Cida: Boa noite! Só isso aqui. Pão de forma R$ 7,90 Café Madrugada 250g R$ 12,50 TOTAL R$ 20,40 Cliente pagou R$ 50,00"
+  - paragraph:
+    - text: "Troco montado:"
+    - strong: R$ 25,00
+    - text: (2 peças)
+  - group "Cédulas e moedas":
+    - button "R$50 (adicionar 50 reais)": R$50
+    - button "R$20 (adicionar 20 reais)": R$20
+    - button "R$10 (adicionar 10 reais)": R$10
+    - button "R$5 (adicionar 5 reais)": R$5
+    - button "R$2 (adicionar 2 reais)": R$2
+    - button "R$1 (adicionar 1 real)": R$1
+    - button "50¢ (adicionar 50 centavos)": 50¢
+    - button "25¢ (adicionar 25 centavos)": 25¢
+    - button "10¢ (adicionar 10 centavos)": 10¢
+    - button "5¢ (adicionar 5 centavos)": 5¢
+  - status
+  - button "Depois (Esc)"
+  - button "Desfazer"
+  - button "Limpar"
+  - button "Entregar troco"
+  - paragraph: ⏱ O relógio continua andando. As ameaças ficam paradas enquanto esta janela está aberta.

@@ -1,0 +1,67 @@
+{
+  "htmlcs": {
+    "menu": {
+      "errors": [],
+      "warnings": 9,
+      "notices": 48
+    },
+    "Como jogar": {
+      "errors": [],
+      "warnings": 4,
+      "notices": 29
+    },
+    "Recordes": {
+      "errors": [],
+      "warnings": 3,
+      "notices": 29
+    },
+    "Conquistas": {
+      "errors": [],
+      "warnings": 19,
+      "notices": 28
+    },
+    "Configurações": {
+      "errors": [],
+      "warnings": 6,
+      "notices": 62
+    },
+    "Clima": {
+      "crashed": "Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'replace')"
+    },
+    "HUD": {
+      "errors": [],
+      "warnings": 43,
+      "notices": 27
+    },
+    "Resultado": {
+      "errors": [],
+      "warnings": 3,
+      "notices": 41
+    }
+  },
+  "axe": {
+    "clima": [],
+    "hud": [],
+    "troco": [],
+    "pausa": [],
+    "resultado": [],
+    "altoContraste": []
+  },
+  "reflow": {
+    "celular-em-pe": 0,
+    "sobreposicao-em-pe": false,
+    "sobreposicao-lista-aberta-em-pe": false,
+    "celular-deitado": 0,
+    "sobreposicao-deitado": false,
+    "sobreposicao-lista-aberta-deitado": false,
+    "zoom200-Menu": 0,
+    "zoom200-Configurações": 0,
+    "zoom200-Como jogar": 0
+  },
+  "errors": {
+    "menus": [],
+    "partida": [],
+    "celular-em-pe": [],
+    "celular-deitado": []
+  }
+}

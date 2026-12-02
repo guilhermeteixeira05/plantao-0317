@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" font-family="Arial, sans-serif" font-size="13" role="img" aria-label="Wireframe de baixa fidelidade: menu principal">
+  <rect width="800" height="560" fill="#fff"/>
+  <text x="16" y="24" font-size="12" fill="#666">WF-01 · Menu principal (desktop) · baixa fidelidade</text>
+  <rect x="250" y="40" width="300" height="50" fill="none" stroke="#333" stroke-dasharray="4 3"/>
+  <text x="400" y="70" text-anchor="middle" font-weight="bold">[ LOGO: PLANTÃO 03:17 ]</text>
+  <text x="400" y="108" text-anchor="middle" fill="#555">FECHA ESSA LOJA! · frase de divulgação</text>
+  <rect x="40" y="130" width="400" height="150" fill="#f3f3f3" stroke="#333"/>
+  <text x="56" y="154" font-weight="bold">Desafio diário — DD/MM/AAAA</text>
+  <text x="56" y="176" fill="#555">Mesma sequência para todos · código P317-AAAAMMDD</text>
+  <rect x="56" y="200" width="230" height="40" fill="#ccc" stroke="#333"/><text x="171" y="225" text-anchor="middle">Jogar desafio de hoje</text>
+  <rect x="296" y="200" width="128" height="40" fill="#fff" stroke="#333"/><text x="360" y="225" text-anchor="middle">Copiar link</text>
+  <rect x="40" y="296" width="400" height="240" fill="#f3f3f3" stroke="#333"/>
+  <text x="56" y="320" font-weight="bold">Turno livre</text>
+  <g fill="#fff" stroke="#333">
+    <rect x="56" y="332" width="368" height="28"/><rect x="56" y="364" width="368" height="28"/><rect x="56" y="396" width="368" height="28"/>
+  </g>
+  <text x="70" y="351">( ) 1. Calmo   (•) 2. Estranho   ( ) 3. Caótico ...</text>
+  <text x="70" y="383" fill="#777">(radio group com descrição e duração)</text>
+  <rect x="56" y="436" width="368" height="40" fill="#ccc" stroke="#333"/><text x="240" y="461" text-anchor="middle">▶ Começar turno livre</text>
+  <rect x="56" y="488" width="270" height="36" fill="#fff" stroke="#333"/><text x="66" y="511" fill="#777">Código de amigo…</text>
+  <rect x="334" y="488" width="90" height="36" fill="#fff" stroke="#333"/><text x="379" y="511" text-anchor="middle">Jogar</text>
+  <rect x="460" y="130" width="300" height="406" fill="#f3f3f3" stroke="#333"/>
+  <text x="476" y="154" font-weight="bold">Navegação</text>
+  <g fill="#fff" stroke="#333">
+    <rect x="476" y="166" width="268" height="40"/><rect x="476" y="214" width="268" height="40"/><rect x="476" y="262" width="268" height="40"/><rect x="476" y="310" width="268" height="40"/><rect x="476" y="358" width="268" height="40"/>
+  </g>
+  <text x="610" y="191" text-anchor="middle">Como jogar</text>
+  <text x="610" y="239" text-anchor="middle">Recordes e histórico</text>
+  <text x="610" y="287" text-anchor="middle">Conquistas</text>
+  <text x="610" y="335" text-anchor="middle">Configurações e acessibilidade</text>
+  <text x="610" y="383" text-anchor="middle">Clima da sua cidade</text>
+  <rect x="476" y="414" width="200" height="24" rx="12" fill="#fff" stroke="#333"/><text x="486" y="431" fill="#555">chip: clima real / fictício</text>
+  <text x="476" y="466" fill="#555">Melhor pontuação · turnos vencidos</text>
+  <text x="476" y="490" fill="#555">Lembrete de controles (WASD, E, Esc)</text>
+  <text x="476" y="520" fill="#555">Rodapé: créditos + atribuição Open-Meteo</text>
+</svg>

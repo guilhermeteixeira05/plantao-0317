@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" font-family="Arial, sans-serif" font-size="12" role="img" aria-label="Wireframe de baixa fidelidade: jogo no celular em pé e deitado">
+  <rect width="700" height="520" fill="#fff"/>
+  <text x="16" y="20" font-size="12" fill="#666">WF-05 · Celular: em pé (375×812) e deitado (844×390)</text>
+  <rect x="30" y="34" width="220" height="476" rx="18" fill="#e9e9e9" stroke="#333" stroke-width="2"/>
+  <rect x="42" y="50" width="96" height="62" fill="#fff" stroke="#333"/><text x="48" y="68" font-weight="bold">03:17</text><text x="48" y="86" fill="#555">tempo · zona</text>
+  <rect x="146" y="50" width="44" height="36" fill="#fff" stroke="#333"/><text x="168" y="73" text-anchor="middle">📋</text>
+  <rect x="196" y="50" width="44" height="36" fill="#fff" stroke="#333"/><text x="218" y="73" text-anchor="middle">⏸</text>
+  <rect x="146" y="92" width="94" height="40" fill="#fff" stroke="#333"/><text x="152" y="116">CAOS ▮▮▯▯</text>
+  <circle cx="140" cy="260" r="8" fill="#999"/><text x="140" y="285" text-anchor="middle" fill="#777">jogador centralizado</text>
+  <rect x="50" y="340" width="180" height="34" fill="#fff" stroke="#333"/><text x="140" y="361" text-anchor="middle">mensagens</text>
+  <circle cx="90" cy="450" r="44" fill="#fff" stroke="#333"/><circle cx="90" cy="450" r="18" fill="#bbb"/><text x="90" y="506" text-anchor="middle" fill="#555">joystick</text>
+  <circle cx="200" cy="450" r="36" fill="#ddd" stroke="#333"/><text x="200" y="455" text-anchor="middle" font-weight="bold">E</text><text x="200" y="506" text-anchor="middle" fill="#555">interagir</text>
+  <rect x="290" y="120" width="390" height="190" rx="18" fill="#e9e9e9" stroke="#333" stroke-width="2"/>
+  <rect x="302" y="130" width="90" height="48" fill="#fff" stroke="#333"/><text x="308" y="150" font-weight="bold">03:17</text>
+  <rect x="560" y="130" width="110" height="48" fill="#fff" stroke="#333"/><text x="566" y="150">⏸ · CAOS</text>
+  <circle cx="485" cy="210" r="7" fill="#999"/>
+  <circle cx="335" cy="270" r="30" fill="#fff" stroke="#333"/><text x="335" y="274" text-anchor="middle" fill="#555">joy</text>
+  <rect x="380" y="276" width="210" height="26" fill="#fff" stroke="#333"/><text x="485" y="293" text-anchor="middle">prompt entre os controles</text>
+  <rect x="380" y="246" width="210" height="24" fill="#fff" stroke="#999"/><text x="485" y="262" text-anchor="middle" fill="#777">mensagens (máx. 2)</text>
+  <circle cx="635" cy="268" r="26" fill="#ddd" stroke="#333"/><text x="635" y="272" text-anchor="middle">E</text>
+  <text x="290" y="340" fill="#555">Regras: alvos ≥ 44 px · controles nunca sobre o HUD ·</text>
+  <text x="290" y="358" fill="#555">câmera com margem para o personagem não ficar sob o HUD.</text>
+</svg>
