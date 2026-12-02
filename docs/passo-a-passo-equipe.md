@@ -38,5 +38,5 @@ Tudo o que dava para fazer por computador já está pronto: jogo, testes automá
 - [ ] Conferir a duração (até 10 min).
 
 ## 7. Entrega
-- [ ] Conferir as 6 entregas: aplicação publicada · repositório · README · commits da equipe · relatórios de usabilidade e acessibilidade (com os resultados dos itens 3 e 4) · vídeo.
+- [ ] Conferir as 6 entregas: aplicação publicada · repositório · README · commits da equipe · [relatório técnico de usabilidade e acessibilidade](relatorio-tecnico-usabilidade-acessibilidade.md) (completar com os resultados dos itens 3 e 4) · vídeo.
 - [ ] Enviar os links ao professor. Se ele pedir RA, colocar na capa do relatório (os RAs não ficam no repositório público).

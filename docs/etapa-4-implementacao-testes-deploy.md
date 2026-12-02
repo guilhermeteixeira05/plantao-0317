@@ -66,5 +66,5 @@ Roteiro em [`roteiro-apresentacao.md`](roteiro-apresentacao.md). Base pronta: `n
 | Repositório Git com código completo | ✅ https://github.com/guilhermeteixeira05/plantao-0317 |
 | README e instruções de execução | ✅ `README.md` |
 | Histórico de commits real da equipe | ⏳ Cada integrante faz os próprios commits (seção 4) |
-| Relatório técnico de usabilidade e acessibilidade | ✅ `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`; faltam só os testes com pessoas reais |
+| Relatório técnico de usabilidade e acessibilidade | ✅ [`relatorio-tecnico-usabilidade-acessibilidade.md`](relatorio-tecnico-usabilidade-acessibilidade.md) (detalhes em `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`); faltam só os testes com pessoas reais |
 | Vídeo de até 10 min | ⏳ Roteiro e vídeo-base da partida prontos; narração pela equipe |
