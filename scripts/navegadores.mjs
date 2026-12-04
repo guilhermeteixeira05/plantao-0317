@@ -40,6 +40,7 @@ for (const [nome, type, launchOpts] of targets) {
     await page.getByRole('radio', { name: /Calmo/ }).check();
     await page.getByRole('button', { name: /Começar/ }).click();
     await page.waitForFunction(() => !!window.__plantao && !!document.querySelector('.hud'), null, { timeout: 30000 });
+    await page.getByRole('button', { name: /Começar o turno/ }).click({ timeout: 5000 }).catch(() => {}); // resumo "Como vencer"
     await wait(1000);
     r.checks['partida inicia'] = true;
     r.checks['renderizador'] = await page.evaluate(() => (window.__plantao.game.config.renderType === 2 ? 'WebGL' : 'Canvas'));

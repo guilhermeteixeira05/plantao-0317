@@ -2,18 +2,20 @@ import { useState } from 'react';
 import { ConfirmDialog, Modal } from '../../components/Modal';
 import { useAppStore } from '../../hooks/useAppStore';
 import { HowToContent } from '../howto/HowToPlay';
+import { WinRules } from './GoalBriefing';
 
 interface Props {
+  touch: boolean;
   onResume: () => void;
   onRestart: () => void;
   onQuit: () => void;
 }
 
 /** Pausa: continuar, ajuda, ajustes rápidos, reiniciar e sair (com confirmação). */
-export function PauseMenu({ onResume, onRestart, onQuit }: Props) {
+export function PauseMenu({ touch, onResume, onRestart, onQuit }: Props) {
   const { save, updateSettings } = useAppStore();
   const s = save.settings;
-  const [view, setView] = useState<'main' | 'help'>('main');
+  const [view, setView] = useState<'main' | 'help' | 'goal'>('main');
   const [confirm, setConfirm] = useState<'restart' | 'quit' | null>(null);
 
   if (confirm) {
@@ -26,6 +28,19 @@ export function PauseMenu({ onResume, onRestart, onQuit }: Props) {
         onCancel={() => setConfirm(null)}
         onConfirm={confirm === 'restart' ? onRestart : onQuit}
       />
+    );
+  }
+
+  if (view === 'goal') {
+    return (
+      <Modal title="🎯 Como vencer o turno" onClose={() => setView('main')}>
+        <WinRules touch={touch} />
+        <div className="modal-actions">
+          <button type="button" className="btn btn-primary" onClick={() => setView('main')} data-autofocus>
+            Voltar
+          </button>
+        </div>
+      </Modal>
     );
   }
 
@@ -48,6 +63,9 @@ export function PauseMenu({ onResume, onRestart, onQuit }: Props) {
       <div className="menu-actions">
         <button type="button" className="btn btn-primary btn-block" onClick={onResume} data-autofocus>
           ▶ Continuar (Esc)
+        </button>
+        <button type="button" className="btn btn-block" onClick={() => setView('goal')}>
+          🎯 Como vencer
         </button>
         <button type="button" className="btn btn-block" onClick={() => setView('help')}>
           ❓ Como jogar

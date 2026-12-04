@@ -48,7 +48,26 @@ async function startGame(page, difficulty = 'Calmo') {
   await page.getByRole('radio', { name: new RegExp(difficulty) }).check();
   await page.getByRole('button', { name: /Começar/ }).click();
   await page.waitForFunction(() => !!window.__plantao && !!document.querySelector('.hud'), null, { timeout: 20000 });
+  await dismissBriefing(page);
   await wait(800);
+}
+
+// Resumo "Como vencer" (aparece até a primeira vitória): registra uma vez e começa o turno.
+let briefingCaptured = false;
+async function dismissBriefing(page) {
+  const btn = page.getByRole('button', { name: /Começar o turno/ });
+  const open = await btn.waitFor({ timeout: 4000 }).then(
+    () => true,
+    () => false,
+  );
+  if (!open) return;
+  if (!briefingCaptured) {
+    briefingCaptured = true;
+    await wait(400);
+    await shot(page, 'como-vencer.png');
+    report.axe['Como vencer'] = await axe(page, 'Como vencer (resumo no início do turno)');
+  }
+  await btn.click();
 }
 
 const scene = (page, fn, arg) => page.evaluate(fn, arg);
@@ -288,6 +307,7 @@ const report = { htmlcs: {}, axe: {}, reflow: {}, errors: {} };
   // derrota explicada
   await click(page, /Jogar de novo/);
   await page.waitForFunction(() => window.__plantao && !window.__plantao.finished && document.querySelector('.hud'), null, { timeout: 20000 });
+  await dismissBriefing(page);
   await wait(600);
   await scene(page, () => window.__plantao.ctrl.mistake(500));
   await page.waitForSelector('#why', { timeout: 10000 });

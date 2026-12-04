@@ -9,6 +9,11 @@ import { AppStoreProvider } from '../hooks/useAppStore';
 import { SettingsScreen } from '../features/settings/SettingsScreen';
 import { createRng } from '../utils/rng';
 import { createChangePuzzle } from '../game/minigames/changeMaking';
+import { GoalBriefing } from '../features/game/GoalBriefing';
+import { Hud } from '../features/game/Hud';
+import { ShiftController } from '../game/systems/ShiftController';
+import { offlineWeather } from '../services/weatherService';
+import type { HudSnapshot } from '../types/game';
 
 afterEach(cleanup);
 // O jsdom não implementa canvas; o axe só usa para detectar ícones-ligadura.
@@ -75,6 +80,45 @@ describe('Outros componentes acessíveis', () => {
     expect(screen.getByRole('alertdialog')).toBeTruthy();
     expect(document.activeElement?.textContent).toBe('Cancelar');
     expect(await axeViolations(container)).toEqual([]);
+  });
+  it('resumo "Como vencer": foco em Começar, Esc também começa, sem violações', async () => {
+    const onStart = vi.fn();
+    const { container } = render(<GoalBriefing touch={false} onStart={onStart} />);
+    expect(screen.getByRole('dialog', { name: /Como vencer/ })).toBeTruthy();
+    expect(document.activeElement?.textContent).toMatch(/Começar o turno/);
+    expect(screen.getByText(/porta da frente antes das 06:00/)).toBeTruthy();
+    expect(await axeViolations(container)).toEqual([]);
+    fireEvent.keyDown(screen.getByRole('dialog'), { key: 'Escape' });
+    expect(onStart).toHaveBeenCalled();
+  });
+  it('HUD mostra o próximo passo (versão curta no celular) sem violações', async () => {
+    const ctrl = new ShiftController(1, ['biscoitos']);
+    const hud: HudSnapshot = {
+      clock: ctrl.clock,
+      progress: 0,
+      secondsLeft: ctrl.secondsLeft,
+      chaos: 5,
+      chaosTier: 0,
+      objectives: ctrl.objectiveViews(),
+      carrying: null,
+      activeEvents: [],
+      customersWaiting: 0,
+      score: 0,
+      lightsOut: false,
+      closingUnlocked: false,
+      nextStep: ctrl.nextStep(),
+      forgivesLeft: 2,
+    };
+    const props = { hud, zone: 'Caixa', weather: offlineWeather(), showObjectives: true, onToggleObjectives: () => {}, onPause: () => {} };
+    const { container, rerender } = render(<Hud {...props} compact={false} />);
+    const status = screen.getByRole('status');
+    expect(status.textContent).toContain('PRÓXIMO PASSO');
+    expect(status.textContent).toContain('e depois feche a loja');
+    expect(status.textContent).toMatch(/Falta: caixa/);
+    expect(await axeViolations(container)).toEqual([]);
+    rerender(<Hud {...props} compact />);
+    expect(screen.getByRole('status').textContent).toContain('depois fechar a loja');
+    expect(screen.getByRole('status').textContent).not.toMatch(/Falta:/);
   });
   it('tela de configurações sem violações detectáveis', async () => {
     const { container } = render(

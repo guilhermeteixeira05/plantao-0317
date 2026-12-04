@@ -22,6 +22,7 @@ for (const [nome, opts] of [
   await page.getByRole('radio', { name: /Calmo/ }).check();
   await page.getByRole('button', { name: /Começar/ }).click();
   await page.waitForSelector('.hud', { timeout: 30000 });
+  await page.getByRole('button', { name: /Começar o turno/ }).click({ timeout: 5000 }).catch(() => {}); // resumo "Como vencer"
   await page.waitForFunction(() => document.querySelector('canvas'), null, { timeout: 15000 });
   await page.waitForTimeout(2500);
   const relogio = await page.locator('.hud-clock').innerText();

@@ -477,6 +477,34 @@ select {
   inset: 0;
   background: repeating-linear-gradient(90deg, transparent 0 calc(25% - 1px), rgba(0, 0, 0, 0.6) calc(25% - 1px) 25%);
 }
+/* "Próximo passo": sempre visível, inclusive no celular (lista de tarefas recolhida). */
+.hud-goal {
+  border-color: var(--yellow);
+  display: grid;
+  gap: 1px;
+  line-height: 1.1;
+}
+.hud-goal.closing {
+  border-color: var(--good);
+}
+.goal-label {
+  font-size: 0.9rem;
+  color: var(--yellow);
+  letter-spacing: 0.04em;
+}
+.hud-goal.closing .goal-label {
+  color: var(--good);
+}
+.goal-title {
+  font-size: 1.15rem;
+  color: #fff;
+}
+.win-steps {
+  display: grid;
+  gap: 8px;
+  padding-left: 1.4rem;
+  margin: 0 0 12px;
+}
 .objectives {
   font-size: 1.1rem;
   line-height: 1.15;
@@ -1117,6 +1145,10 @@ input[type='range'] {
   /* Com controles de toque, a lista aberta para antes do joystick (rola por dentro). */
   .has-touch .hud-left .objectives {
     max-height: max(84px, calc(100dvh - 290px));
+  }
+  /* Celular deitado com a lista aberta: a própria lista mostra o que falta; o "próximo passo" sai para não ir para baixo do joystick. */
+  .has-touch .hud-goal.with-list {
+    display: none;
   }
   .has-touch .hud-right .event-item:nth-child(n + 2),
   .has-touch .hud-right .event-item .hud-small {

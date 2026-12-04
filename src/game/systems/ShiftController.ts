@@ -1,4 +1,4 @@
-import type { DifficultyId, ObjectiveView, Outcome, ProductCategory, RunStats } from '../../types/game';
+import type { DifficultyId, NextStepView, ObjectiveView, Outcome, ProductCategory, RunStats } from '../../types/game';
 import { DIFFICULTIES, type DifficultyDef } from '../../data/difficulties';
 import { CATEGORY_INFO } from '../../data/products';
 import { clockFromProgress } from '../../utils/format';
@@ -273,6 +273,41 @@ export class ShiftController {
         locked: locked || !this.canLockFrontDoor(),
       },
     ];
+  }
+
+  /** Tarefas obrigatórias que ainda faltam, em forma curta (ex.: "caixa 1/3"). */
+  missingTasks(): string[] {
+    const d = this.diff;
+    const count = (done: number, target: number) => (target > 1 ? ` ${Math.min(done, target)}/${target}` : '');
+    const list: [boolean, string][] = [
+      [this.serveDone, `caixa${count(this.stats.customersServed, d.serveTarget)}`],
+      [this.restockDone, `prateleiras${count(d.restockTarget - this.restockPending.length, d.restockTarget)}`],
+      [this.cleanDone, `sujeiras${count(this.stats.spillsCleaned, d.cleanTarget)}`],
+      [this.stockDone, `estoque${count(this.stats.stockChecksDone, d.stockTarget)}`],
+    ];
+    return list.filter(([done]) => !done).map(([, text]) => text);
+  }
+
+  /** O que fazer agora para vencer: primeiro as tarefas, depois o fechamento, na ordem. */
+  nextStep(): NextStepView {
+    if (!this.closingUnlocked()) {
+      const missing = this.missingTasks();
+      const n = missing.length;
+      const left = n === 1 ? 'falta 1' : `faltam ${n}`;
+      return {
+        stage: 'tasks',
+        title: `Termine as tarefas da lista (${left}) e depois feche a loja`,
+        short: `Tarefas: ${left} · depois fechar a loja`,
+        detail: `Falta: ${missing.join(' · ')}`,
+      };
+    }
+    if (!this.closing.keys)
+      return { stage: 'keys', title: 'Fechamento liberado! Ache as chaves da loja', short: 'Ache as chaves da loja', detail: 'Elas foram esquecidas em algum canto da loja' };
+    if (!this.closing.thermostat)
+      return { stage: 'thermostat', title: 'Verifique as geladeiras', short: 'Verifique as geladeiras', detail: 'Em qualquer geladeira: termostato entre 2 °C e 5 °C' };
+    if (!this.closing.backDoor)
+      return { stage: 'backDoor', title: 'Tranque a porta dos fundos', short: 'Tranque a porta dos fundos', detail: 'Fica no Depósito' };
+    return { stage: 'frontDoor', title: 'Tranque a porta da frente para vencer!', short: 'Tranque a porta da frente!', detail: 'Último passo: encerra o turno' };
   }
 
   tasksSummary(): { done: number; total: number } {

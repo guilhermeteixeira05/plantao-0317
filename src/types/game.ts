@@ -73,6 +73,16 @@ export interface ObjectiveView {
   locked?: boolean;
 }
 
+/** "Próximo passo" para vencer, sempre visível no HUD (heurísticas 1 e 10). */
+export interface NextStepView {
+  stage: 'tasks' | 'keys' | 'thermostat' | 'backDoor' | 'frontDoor';
+  /** Frase completa (computador). */
+  title: string;
+  /** Versão curta para telas pequenas. */
+  short: string;
+  detail?: string;
+}
+
 export interface ActiveEventView {
   key: string;
   title: string;
@@ -94,6 +104,7 @@ export interface HudSnapshot {
   score: number;
   lightsOut: boolean;
   closingUnlocked: boolean;
+  nextStep: NextStepView;
   forgivesLeft: number;
 }
 

@@ -32,6 +32,14 @@ export function Hud({ hud, zone, weather, showObjectives, onToggleObjectives, on
             {hud.carrying ? ` · 🖐 ${hud.carrying}` : ''}
           </div>
         </div>
+        <div className={`hud-box hud-goal ${hud.nextStep.stage === 'tasks' ? '' : 'closing'} ${showObjectives ? 'with-list' : ''}`} role="status">
+          <span className="goal-label">PRÓXIMO PASSO</span>
+          <span className="goal-title">
+            <span aria-hidden="true">🎯 </span>
+            {compact ? hud.nextStep.short : hud.nextStep.title}
+          </span>
+          {!compact && hud.nextStep.detail && <span className="obj-detail">{hud.nextStep.detail}</span>}
+        </div>
         {showObjectives && (
           <section className="hud-box objectives" aria-labelledby="obj-title">
             <h2 id="obj-title">TAREFAS {hud.closingUnlocked ? '· FECHAMENTO LIBERADO' : ''}</h2>

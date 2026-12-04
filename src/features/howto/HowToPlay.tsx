@@ -53,7 +53,7 @@ export function HowToContent({ compact }: { compact?: boolean }) {
         <h3>🏁 Vitória e derrota</h3>
         <p>
           <strong>Vence</strong> quem tranca a porta da frente. <strong>Perde</strong> quem é capturado (nas dificuldades fáceis você pode desmaiar e voltar), quem
-          deixa o caos chegar a 100% ou quem chega às 06:00 sem fechar a loja. A tela final explica o que aconteceu e dá uma dica.
+          deixa o caos chegar a 100% ou quem chega às 06:00 sem fechar a loja. A tela final explica o que aconteceu e dá uma dica. Durante o turno, a linha 🎯 <strong>próximo passo</strong> no alto da tela mostra o que fazer agora.
         </p>
       </section>
     </div>

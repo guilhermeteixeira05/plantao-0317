@@ -139,6 +139,7 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
   private eventSeq = 0;
   private keysImg: Phaser.GameObjects.Image | null = null;
   private keyHintRevealed = false;
+  private closingAnnounced = false;
   private lightsOut = false;
   private flickerFor = 0;
   private fridgeOpen = [false, false, false];
@@ -920,7 +921,7 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
       }
       case 'backDoor':
         if (ctrl.closing.backDoor) return dis('Porta dos fundos trancada ✔');
-        if (!ctrl.closingUnlocked()) return dis('Porta dos fundos', 'Termine as tarefas obrigatórias antes de trancar.');
+        if (!ctrl.closingUnlocked()) return dis('Porta dos fundos', `Ainda não: termine as tarefas (falta: ${ctrl.missingTasks().join(', ')}).`);
         if (!this.player.hasKeys) return dis('Porta dos fundos', 'Você precisa das chaves da loja.');
         return {
           label: 'Trancar a porta dos fundos',
@@ -935,7 +936,7 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
       case 'frontDoor': {
         const storm = this.findEvent('storm_door');
         if (storm) return { label: 'Fechar a porta da frente (está chovendo dentro!)', short: 'Fechar', enabled: true, run: () => this.finishEvent(storm, true, 'Porta fechada. Agora seque as poças.') };
-        if (!ctrl.closingUnlocked()) return dis('Porta da frente', 'Ainda não: termine as tarefas obrigatórias.');
+        if (!ctrl.closingUnlocked()) return dis('Porta da frente', `Ainda não: termine as tarefas (falta: ${ctrl.missingTasks().join(', ')}).`);
         if (this.lightsOut) return dis('Porta da frente', 'Religue a energia antes de fechar a loja.');
         if (!ctrl.canLockFrontDoor()) {
           const miss = [!ctrl.closing.keys && 'chaves', !ctrl.closing.thermostat && 'geladeiras', !ctrl.closing.backDoor && 'porta dos fundos'].filter(Boolean);
@@ -1340,6 +1341,12 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
 
   private emitHud(): void {
     const ctrl = this.ctrl;
+    // Momento-chave para quem está aprendendo: avisar com destaque que o fechamento abriu.
+    if (!this.closingAnnounced && ctrl.closingUnlocked()) {
+      this.closingAnnounced = true;
+      audio.play('success');
+      this.toast('🔓 Fechamento liberado! Agora: chaves → geladeiras → porta dos fundos → porta da frente.', 'good', true);
+    }
     const activeEvents: ActiveEventView[] = this.active
       .filter((e) => !e.done && e.def.kind !== 'ambience')
       .map((e) => ({
@@ -1365,6 +1372,7 @@ export class ShiftScene extends Phaser.Scene implements ShiftWorld {
       score: ctrl.liveScore(),
       lightsOut: this.lightsOut,
       closingUnlocked: ctrl.closingUnlocked(),
+      nextStep: ctrl.nextStep(),
       forgivesLeft: ctrl.forgivesLeft,
     });
   }

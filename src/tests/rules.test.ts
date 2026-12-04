@@ -64,6 +64,28 @@ describe('Regras do turno', () => {
     const views = c.objectiveViews();
     expect(views.find((v) => v.id === 'frontDoor')?.locked).toBe(false);
   });
+  it('"próximo passo" guia das tarefas até a porta da frente, na ordem', () => {
+    const c = new ShiftController(2, ['biscoitos', 'limpeza']);
+    expect(c.nextStep().stage).toBe('tasks');
+    expect(c.nextStep().title).toContain('faltam 4');
+    expect(c.missingTasks()).toHaveLength(4);
+    expect(c.missingTasks()[1]).toBe('prateleiras 0/2');
+    for (let i = 0; i < c.diff.serveTarget; i++) c.customerServed(true, 5);
+    c.restocked('biscoitos');
+    c.restocked('limpeza');
+    for (let i = 0; i < c.diff.cleanTarget; i++) c.spillCleaned();
+    expect(c.nextStep().title).toContain('falta 1');
+    expect(c.missingTasks()[0]).toMatch(/^estoque/);
+    for (let i = 0; i < c.diff.stockTarget; i++) c.stockChecked();
+    const order: string[] = [];
+    for (const step of ['keys', 'thermostat', 'backDoor'] as const) {
+      order.push(c.nextStep().stage);
+      c.completeClosing(step);
+    }
+    order.push(c.nextStep().stage);
+    expect(order).toEqual(['keys', 'thermostat', 'backDoor', 'frontDoor']);
+    expect(c.nextStep().title).toMatch(/porta da frente/);
+  });
   it('tempo esgotado e caos máximo encerram o turno', () => {
     const c = new ShiftController(3, ['biscoitos']);
     expect(c.tick(10, noPressure)).toBeNull();

@@ -7,8 +7,10 @@ import type { MinigameRequest, MinigameResult } from '../../game/minigames/types
 import { MinigameHost } from '../../components/minigames/MinigameHost';
 import { TouchControls } from '../../components/TouchControls';
 import { useShowTouch } from '../../hooks/useIsTouch';
+import { useAppStore } from '../../hooks/useAppStore';
 import { audio } from '../../services/audioService';
 import { LoadingScreen } from '../menu/LoadingScreen';
+import { GoalBriefing } from './GoalBriefing';
 import { Hud } from './Hud';
 import { PauseMenu } from './PauseMenu';
 
@@ -47,6 +49,10 @@ export function GameScreen({ session, settings, onFinish, onRestart, onQuit }: P
   const compact = typeof window !== 'undefined' && (window.innerWidth < 700 || window.innerHeight < 520);
   const [showObjectives, setShowObjectives] = useState(!compact);
   const showTouch = useShowTouch(settings.touchControls);
+  // Resumo "Como vencer" no início, até a primeira vitória (relógio parado enquanto aberto).
+  const { save } = useAppStore();
+  const needsBriefing = useRef(save.records.shiftsWon === 0);
+  const [briefing, setBriefing] = useState(false);
   const toastId = useRef(0);
   const settingsRef = useRef(settings);
   settingsRef.current = settings;
@@ -112,16 +118,30 @@ export function GameScreen({ session, settings, onFinish, onRestart, onQuit }: P
     setPaused(false);
   }, []);
 
+  useEffect(() => {
+    if (ready && needsBriefing.current) {
+      needsBriefing.current = false;
+      bridgeRef.current.toGame.emit('pause', undefined);
+      setBriefing(true);
+    }
+  }, [ready]);
+
+  const startShift = useCallback(() => {
+    setBriefing(false);
+    bridgeRef.current.toGame.emit('resume', undefined);
+    window.setTimeout(() => containerRef.current?.querySelector('canvas')?.focus(), 0);
+  }, []);
+
   // ESC / P pausam; aba oculta pausa automaticamente.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
-      if ((e.key === 'Escape' || e.key === 'p' || e.key === 'P') && !paused && !minigame && ready) {
+      if ((e.key === 'Escape' || e.key === 'p' || e.key === 'P') && !paused && !minigame && !briefing && ready) {
         e.preventDefault();
         pause();
       }
     };
     const onVis = () => {
-      if (document.hidden && ready && !paused) pause();
+      if (document.hidden && ready && !paused && !briefing) pause();
     };
     window.addEventListener('keydown', onKey);
     document.addEventListener('visibilitychange', onVis);
@@ -129,7 +149,7 @@ export function GameScreen({ session, settings, onFinish, onRestart, onQuit }: P
       window.removeEventListener('keydown', onKey);
       document.removeEventListener('visibilitychange', onVis);
     };
-  }, [pause, paused, minigame, ready]);
+  }, [pause, paused, minigame, briefing, ready]);
 
   const finishMinigame = useCallback((r: MinigameResult) => {
     setMinigame(null);
@@ -174,7 +194,7 @@ export function GameScreen({ session, settings, onFinish, onRestart, onQuit }: P
         {urgentText}
       </div>
 
-      {prompt && !minigame && !paused && (
+      {prompt && !minigame && !paused && !briefing && (
         <div className={`prompt ${prompt.enabled ? '' : 'disabled'}`} aria-live="polite">
           {prompt.enabled ? (
             <>
@@ -189,12 +209,13 @@ export function GameScreen({ session, settings, onFinish, onRestart, onQuit }: P
         </div>
       )}
 
-      {showTouch && ready && !minigame && !paused && (
+      {showTouch && ready && !minigame && !paused && !briefing && (
         <TouchControls input={bridgeRef.current.virtualInput} prompt={prompt} onInteract={() => bridgeRef.current.toGame.emit('interact', undefined)} />
       )}
 
       {minigame && <MinigameHost req={minigame} showHints={settings.showHints} onDone={finishMinigame} />}
-      {paused && <PauseMenu onResume={resume} onRestart={onRestart} onQuit={onQuit} />}
+      {briefing && <GoalBriefing touch={showTouch} onStart={startShift} />}
+      {paused && <PauseMenu touch={showTouch} onResume={resume} onRestart={onRestart} onQuit={onQuit} />}
       {!ready && (
         <div style={{ position: 'absolute', inset: 0 }}>
           <LoadingScreen progress={boot} label="Montando a loja…" />
