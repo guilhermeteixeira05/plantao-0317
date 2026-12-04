@@ -1,0 +1,183 @@
+{
+  "_comentario": "Texto da narração do vídeo de demonstração. 'legenda' é o que aparece na tela; 'fala' (opcional) é o mesmo texto escrito do jeito que a voz sintética pronuncia melhor. Gere os áudios com: powershell -File scripts/gerar-narracao.ps1",
+  "falas": [
+    {
+      "id": "abertura",
+      "legenda": "Plantão 03:17 — Fecha essa loja! Projeto A3 de Guilherme Pereira Teixeira, Gabriel Pereira, Henrique Araujo Soares e João Luiz da Silva.",
+      "fala": "Plantão zero três e dezessete: fecha essa loja! Projeto A3 de Guilherme Pereira Teixeira, Gabriel Pereira, Henrique Araujo Soares e João Luiz da Silva."
+    },
+    {
+      "id": "problema",
+      "legenda": "O problema: quem joga em pausas curtas encontra poucos jogos que sejam ao mesmo tempo rápidos, acessíveis, imprevisíveis e fáceis de compartilhar. Os jogos de terror cômico que viralizaram pedem computador, instalação e amigos online."
+    },
+    {
+      "id": "publico",
+      "legenda": "O público-alvo, como hipótese, são jovens de 16 a 30 anos que jogam em sessões curtas. Um teste com dois participantes reais, de 15 anos, mostrou que eles gostaram do jogo, mas tiveram dificuldade para entender como vencer."
+    },
+    {
+      "id": "solucao",
+      "legenda": "A solução: um jogo de terror cômico num mercadinho brasileiro 24 horas. É preciso terminar o turno da madrugada, das 3h17 às 6h, em cerca de seis minutos. Roda no navegador, sem instalar nada e sem conta, e sem violência gráfica.",
+      "fala": "A solução: um jogo de terror cômico num mercadinho brasileiro vinte e quatro horas. É preciso terminar o turno da madrugada, das três e dezessete às seis da manhã, em cerca de seis minutos. Roda no navegador, sem instalar nada e sem conta, e sem violência gráfica."
+    },
+    {
+      "id": "menu",
+      "legenda": "No menu ficam o desafio diário, que é igual para todo mundo no mesmo dia, o turno livre em cinco dificuldades e o campo para jogar a mesma partida de um amigo, usando um código."
+    },
+    {
+      "id": "comojogar",
+      "legenda": "A tela Como jogar explica o objetivo, os controles, as tarefas e as ameaças. Ela também fica disponível dentro da pausa."
+    },
+    {
+      "id": "clima",
+      "legenda": "Aqui entra a API pública Open-Meteo: o jogo busca a cidade e o clima atual, e chuva, tempestade ou calor mudam os eventos da noite. Sem internet, o jogo avisa e continua funcionando.",
+      "fala": "Aqui entra a A P I pública Open Meteo: o jogo busca a cidade e o clima atual, e chuva, tempestade ou calor mudam os eventos da noite. Sem internet, o jogo avisa e continua funcionando."
+    },
+    {
+      "id": "acessibilidade",
+      "legenda": "Nas configurações há alto contraste, texto maior, redução de efeitos, sustos suaves, legendas e controles de toque."
+    },
+    {
+      "id": "comecar",
+      "legenda": "Agora vamos jogar no nível Calmo, com o código PLANTA3. Quem digitar o mesmo código joga exatamente a mesma noite.",
+      "fala": "Agora vamos jogar no nível Calmo, com o código PLANTA três. Quem digitar o mesmo código joga exatamente a mesma noite."
+    },
+    {
+      "id": "comovencer",
+      "legenda": "Antes do turno, o resumo Como vencer mostra os três passos para ganhar. Ele foi criado depois do teste com usuários, porque os participantes não entenderam como vencer."
+    },
+    {
+      "id": "inicio",
+      "legenda": "O turno começou. Quem joga aqui é um robô que criamos para testar o jogo: ele anda pelo mapa e resolve os minigames como uma pessoa."
+    },
+    {
+      "id": "mg_change",
+      "legenda": "No caixa, o jogador monta o troco certo com notas e moedas do Real."
+    },
+    {
+      "id": "mg_fefo",
+      "legenda": "Na reposição, o produto que vence antes vai para a frente da prateleira."
+    },
+    {
+      "id": "mg_mop",
+      "legenda": "Para limpar, o jogador pega o rodo no balde e passa em toda a sujeira."
+    },
+    {
+      "id": "mg_power",
+      "legenda": "Apagão! Um único botão religa a energia. Antes era um quebra-cabeça, que os participantes do teste acharam confuso."
+    },
+    {
+      "id": "mg_stock",
+      "legenda": "No estoque, o jogador confere a nota fiscal com as caixas."
+    },
+    {
+      "id": "mg_thermostat",
+      "legenda": "Nas geladeiras, cada termostato precisa ficar entre 2 e 5 graus.",
+      "fala": "Nas geladeiras, cada termostato precisa ficar entre dois e cinco graus."
+    },
+    {
+      "id": "mg_padlock",
+      "legenda": "Último passo: girar o cadeado até o código da etiqueta e trancar a porta da frente."
+    },
+    {
+      "id": "mg_cardMachine",
+      "legenda": "A maquininha travou: é só repetir a sequência de símbolos."
+    },
+    {
+      "id": "mg_decision",
+      "legenda": "Algumas situações pedem uma decisão, e cada escolha muda o caos da noite."
+    },
+    {
+      "id": "evento",
+      "legenda": "Durante a noite acontecem eventos aleatórios, e o painel mostra o que fazer em cada um."
+    },
+    {
+      "id": "fechamento",
+      "legenda": "Tarefas feitas: o fechamento foi liberado, com um aviso e um som. Agora faltam as chaves, as geladeiras e as duas portas."
+    },
+    {
+      "id": "pausa",
+      "legenda": "A pausa funciona a qualquer hora com Esc, e o jogo pausa sozinho se você troca de aba: é o controle e a liberdade do usuário."
+    },
+    {
+      "id": "f_hud",
+      "legenda": "No alto da tela ficam o relógio da madrugada, a lista de tarefas e o medidor de caos. É a primeira heurística de Nielsen: mostrar sempre o que está acontecendo.",
+      "fala": "No alto da tela ficam o relógio da madrugada, a lista de tarefas e o medidor de caos. É a primeira heurística de Nílsen: mostrar sempre o que está acontecendo."
+    },
+    {
+      "id": "f_proximo",
+      "legenda": "A linha Próximo passo diz o que fazer agora e o que ainda falta. Ela também nasceu do teste com usuários."
+    },
+    {
+      "id": "f_caos",
+      "legenda": "O caos sobe com clientes esperando, eventos ignorados, sujeira e erros, e desce quando o jogador resolve as coisas. Se chegar a 100%, o turno acaba.",
+      "fala": "O caos sobe com clientes esperando, eventos ignorados, sujeira e erros, e desce quando o jogador resolve as coisas. Se chegar a cem por cento, o turno acaba."
+    },
+    {
+      "id": "f_arq1",
+      "legenda": "Por dentro, os menus, o painel e os minigames são feitos em React com TypeScript, e o mapa e os personagens são desenhados com o Phaser.",
+      "fala": "Por dentro, os menus, o painel e os minigames são feitos em Ríact com TaipScript, e o mapa e os personagens são desenhados com o Fêiser."
+    },
+    {
+      "id": "f_arq2",
+      "legenda": "As regras do jogo, como relógio, caos, pontuação e eventos, ficam em módulos separados da tela. Isso permite testar tudo com 65 testes automáticos.",
+      "fala": "As regras do jogo, como relógio, caos, pontuação e eventos, ficam em módulos separados da tela. Isso permite testar tudo com sessenta e cinco testes automáticos."
+    },
+    {
+      "id": "f_bloqueio",
+      "legenda": "As portas ficam trancadas até as tarefas acabarem, e o jogo diz o que falta. Isso evita que o jogador tente fechar a loja antes da hora: é a prevenção de erros."
+    },
+    {
+      "id": "f_semente",
+      "legenda": "Cada turno nasce de uma semente. O mesmo código gera a mesma noite, e é assim que funcionam o desafio diário e o link para desafiar um amigo."
+    },
+    {
+      "id": "f_acess",
+      "legenda": "O jogo funciona pelo teclado, pelo toque no celular e pelo mouse. O painel e os minigames são feitos em HTML, com nomes e estados que um leitor de tela consegue anunciar.",
+      "fala": "O jogo funciona pelo teclado, pelo toque no celular e pelo mouse. O painel e os minigames são feitos em agá tê eme éle, com nomes e estados que um leitor de tela consegue anunciar."
+    },
+    {
+      "id": "f_robo",
+      "legenda": "Com esse robô, jogamos turnos inteiros em todas as dificuldades e ajustamos o equilíbrio do jogo. Ele mostrou, por exemplo, que uma das ameaças corria mais rápido que o jogador, e isso foi corrigido."
+    },
+    {
+      "id": "f_deploy",
+      "legenda": "O código fica no GitHub. A cada atualização, os testes rodam sozinhos e, se passarem, o jogo é publicado no GitHub Pages.",
+      "fala": "O código fica no Guit Rãb. A cada atualização, os testes rodam sozinhos e, se passarem, o jogo é publicado no Guit Rãb Peidjes."
+    },
+    {
+      "id": "resultado",
+      "legenda": "Loja fechada! A tela final mostra a pontuação, a avaliação do turno e tudo o que aconteceu na noite."
+    },
+    {
+      "id": "derrota",
+      "legenda": "Se o jogador perder, a tela Por que perdi explica a causa e dá uma dica."
+    },
+    {
+      "id": "compartilhar",
+      "legenda": "Dá para compartilhar uma imagem, um texto e o link do mesmo turno com um amigo."
+    },
+    {
+      "id": "conquistas",
+      "legenda": "Conquistas e recordes ficam salvos no próprio navegador, com Local Storage, sem precisar de conta.",
+      "fala": "Conquistas e recordes ficam salvos no próprio navegador, com o Local Istoráge, sem precisar de conta."
+    },
+    {
+      "id": "testes",
+      "legenda": "Nos testes técnicos: 65 testes automáticos, o jogo funcionando no Chrome, no Edge e no motor do Safari, zero violações no verificador axe e nota 100 de acessibilidade no Lighthouse. O robô venceu em todas as dificuldades.",
+      "fala": "Nos testes técnicos: sessenta e cinco testes automáticos, o jogo funcionando no Crôme, no Édge e no motor do Safári, zero violações no verificador Ács e nota cem de acessibilidade no Laitrause. O robô venceu em todas as dificuldades."
+    },
+    {
+      "id": "usuarios",
+      "legenda": "Com duas pessoas reais, foram 7 de 16 tarefas concluídas, nenhuma vitória e nota SUS de 51, abaixo da meta de 68. Os dois problemas apontados, o quadro de luz e não entender como vencer, já foram corrigidos.",
+      "fala": "Com duas pessoas reais, foram sete de dezesseis tarefas concluídas, nenhuma vitória e nota Sus de cinquenta e um, abaixo da meta de sessenta e oito. Os dois problemas apontados, o quadro de luz e não entender como vencer, já foram corrigidos."
+    },
+    {
+      "id": "proximos",
+      "legenda": "Próximos passos: testar a versão corrigida com mais pessoas e fazer um teste com leitor de tela, que ainda não foi feito."
+    },
+    {
+      "id": "fim",
+      "legenda": "Obrigado por assistir! O jogo está no ar, e o link está na tela."
+    }
+  ]
+}
