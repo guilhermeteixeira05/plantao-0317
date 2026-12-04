@@ -120,9 +120,11 @@ Marcas e produtos do mercadinho são **fictícios**. Os jogos citados como refer
 
 ## Equipe
 
-- Guilherme Pereira Teixeira
-- Gabriel Pereira
-- Henrique Araujo Soares
-- João Luiz da Silva
+| Integrante | RA |
+|---|---|
+| Guilherme Pereira Teixeira | 824212194 |
+| Gabriel Pereira | 824228350 |
+| Henrique Araujo Soares | 824227998 |
+| João Luiz da Silva | 82420546 |
 
 O que falta fazer: [docs/passo-a-passo-equipe.md](docs/passo-a-passo-equipe.md)

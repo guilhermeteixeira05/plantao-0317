@@ -4,7 +4,7 @@
 |---|---|
 | **Projeto** | PLANTÃO 03:17 — FECHA ESSA LOJA! (Projeto A3) |
 | **Aplicação avaliada** | https://guilhermeteixeira05.github.io/plantao-0317/ (build de produção) e versão local (`npm run dev`) |
-| **Equipe** | Guilherme Pereira Teixeira · Gabriel Pereira · Henrique Araujo Soares · João Luiz da Silva |
+| **Equipe (RA)** | Guilherme Pereira Teixeira (824212194) · Gabriel Pereira (824228350) · Henrique Araujo Soares (824227998) · João Luiz da Silva (82420546) |
 | **Período dos testes** | 30/11/2026 a 03/12/2026 |
 | **Tipo de avaliação** | **Técnica** (ferramentas automáticas, inspeção e partidas automáticas) + **teste com 2 usuários reais** (seção 3.3), registrado em [`testes-usuarios/`](testes-usuarios/). |
 

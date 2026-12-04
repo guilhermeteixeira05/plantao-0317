@@ -62,4 +62,4 @@ Enviar ao professor:
 Antes de enviar:
 - [ ] Fazer o push das mudanças (item 1), para o site e o repositório ficarem iguais ao vídeo.
 - [ ] Conferir os commits da equipe (item 2).
-- Se o professor pedir RA, colocar na capa do relatório (os RAs não ficam no repositório público).
+- Os RAs de todos estão no `README.md`, no índice da documentação e na capa do relatório técnico.
