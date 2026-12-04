@@ -1,7 +1,7 @@
 # Etapa 1 — Definição do problema e público-alvo
 
 > Projeto A3 · **PLANTÃO 03:17 — FECHA ESSA LOJA!**
-> Status desta etapa: documento base preparado. **Personas e dores são hipóteses** até a equipe validar com pesquisa real (ver seção 8).
+> Status desta etapa: documento base preparado. **Personas e dores são hipóteses**. Elas foram validadas em parte por um teste com 2 participantes reais (seção 6.1); o restante depende de mais testes (seção 8).
 
 ## 1. Definição do problema
 
@@ -78,14 +78,18 @@ Os jogos de terror cômico cooperativos que viralizaram recentemente resolvem be
 - **Frustrações:** quebra-cabeças com regra confusa que travam o jogo; partidas em que não fica claro o que fazer em seguida.
 - **O que procura:** mecânicas simples e claras, desafio diário para disputar em família, jogar no celular.
 
-### 6.1 Validação parcial (teste real e informal com 2 participantes, até 02/12/2026)
-Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md).
+### 6.1 Validação parcial (teste real com 2 participantes)
+Os participantes têm **15 anos** e **jogam pouco**: um no computador e outro no celular. Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md).
 
 | Hipótese | O que o teste mostrou | Situação |
 |---|---|---|
-| Persona B (Rafael): frustração com **curva de aprendizado longa** | Os dois participantes acharam **confusa** a lógica de religar a energia (quebra-cabeça dos disjuntores) | **Confirmada** → o quebra-cabeça virou um único botão |
-| Persona D (Thiago): frustração com **quebra-cabeças de regra confusa** | Mesmo relato acima (quadro de luz) | **Confirmada** |
-| Demais personas e dores | Não avaliadas nesta rodada (sem tarefas cronometradas e sem SUS) | **Pendente** |
+| Público primário de 16 a 30 anos que joga em sessões curtas | Os participantes têm 15 anos (logo abaixo da faixa) e jogam pouco. Mesmo assim, os dois **gostaram e jogariam com frequência** | **Indício positivo** (amostra pequena) |
+| Persona B (Rafael): frustração com **curva de aprendizado longa** | Os dois acharam confusa a lógica do quadro de luz e concordaram totalmente que o jogo é "complicado de usar" ("demorei para pegar o jeito"). SUS médio: 51,25, abaixo da meta de 68 | **Confirmada** → o quadro de luz virou um único botão; o aprendizado inicial ainda precisa melhorar |
+| Persona D (Thiago): frustração com **regra confusa** e com não saber **o que fazer em seguida** | Os dois apontaram "entender como ganhar" como o mais confuso e não conseguiram fechar a loja | **Confirmada** → foram criados o resumo "Como vencer" e a linha "🎯 próximo passo" (falta testar de novo) |
+| Dor "Perdi e não entendi por quê" | Nenhum dos dois soube explicar a causa da derrota ("é difícil", "nem sei como") | **Confirmada**: a tela "Por que perdi?" não bastou para eles |
+| Dor "Quero comparar com amigos" (compartilhar, desafio diário) | Os dois **não** compartilhariam o resultado nem jogariam o desafio do dia seguinte | **Não confirmada** com estes participantes |
+| Dor "Jogos de terror me assustam demais" | O jogo não os assustou | Não se aplica a estes participantes |
+| Personas A (Bia) e C (Dona Lúcia) | Perfis não representados nesta amostra | **Pendente** |
 
 ## 7. Matriz de proposta de valor (Value Proposition Canvas)
 
@@ -110,4 +114,4 @@ Registro completo: [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md
 - Ranking global em servidor, contas de usuário.
 - Novos mapas/lojas, editor de fases, monetização.
 
-**Validação pendente (depende da equipe):** pesquisa com público real (questionário/entrevistas) para confirmar ou corrigir personas, dores e público-alvo. Um roteiro de teste está em [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md). **Nenhuma entrevista ou resultado de pesquisa foi inventado neste documento.**
+**Validação parcial:** um teste com 2 participantes reais (seção 6.1). Ainda falta testar com mais pessoas do público para confirmar ou corrigir personas, dores e público-alvo. Um roteiro de teste está em [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md). **Nenhuma entrevista ou resultado de pesquisa foi inventado neste documento.**

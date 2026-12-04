@@ -13,7 +13,8 @@
 | 7. Diário, recordes, compartilhamento | Semente por data, links, recordes, histórico, 15 conquistas, Web Share/copiar/PNG |
 | 8. API e persistência | Open-Meteo com cache/offline; LocalStorage versionado |
 | 9. Responsividade e acessibilidade | Toque, HUD compacto, alto contraste, texto maior, reduzir efeitos, sustos suaves |
-| 10. Testes, correções, documentação | 62 testes, auditorias axe/Lighthouse, 7 bugs corrigidos, esta pasta `docs/` |
+| 10. Testes, correções, documentação | 65 testes, auditorias axe/Lighthouse, bugs corrigidos (ver relatório técnico), esta pasta `docs/` |
+| 11. Ajustes do teste com usuários | Quadro de luz virou um botão; resumo "Como vencer" no início do turno, linha "🎯 próximo passo" no HUD e aviso de fechamento liberado |
 
 Detalhes técnicos: [`arquitetura.md`](arquitetura.md). Resultados: [`evidencias-testes.md`](evidencias-testes.md).
 
@@ -22,7 +23,7 @@ Detalhes técnicos: [`arquitetura.md`](arquitetura.md). Resultados: [`evidencias
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # 62 testes
+npm test           # 65 testes
 npm run build      # gera dist/
 npm run preview    # serve dist/ em http://localhost:4173
 ```
@@ -53,10 +54,15 @@ O primeiro commit é feito pela conta de quem publicou e registra que a versão 
 3. Commits pequenos e descritivos (ex.: `docs: resultados do teste com usuários`, `fix: ajuste apontado no teste`).
 4. Pull Request revisado por outro integrante antes de juntar na `main`.
 
-Tarefas que geram commits legítimos de cada integrante: resultados dos testes com usuários e da nota SUS, personas atualizadas, resultado do teste com leitor de tela e no celular físico, ajustes que os testes apontarem.
+Tarefas que geram commits legítimos de cada integrante: resultados de novos testes com usuários, revisão do vídeo e do texto da narração, link do vídeo no README, ajustes que os testes apontarem.
 
 ## 5. Vídeo (até 10 minutos)
-Roteiro em [`roteiro-apresentacao.md`](roteiro-apresentacao.md). Base pronta: `npm run partida -- 1 --video` grava uma partida inteira jogada pelo robô (arquivo em `apresentacao/`, fora do Git) — a equipe narra por cima ou grava ao vivo.
+Vídeo narrado pronto em `apresentacao/video-demonstracao.mp4` (fora do Git), com 8 min 45 s (limite: 10 minutos).
+
+- **Conteúdo:** cartões com o problema, o público-alvo e a solução; passeio pelo menu, pela API de clima e pela acessibilidade; uma partida completa no Calmo, jogada pelo jogador automático; resultado, compartilhamento e conquistas; cartões com os resultados dos testes e os próximos passos.
+- **Narração e legendas:** voz sintética do Windows (Microsoft Maria).
+- **Texto da narração:** [`roteiro-apresentacao.md`](roteiro-apresentacao.md).
+- **Para gravar de novo** (com `npm run dev` ativo): `powershell -ExecutionPolicy Bypass -File scripts/gerar-narracao.ps1` e depois `npm run partida -- 1 --demo`.
 
 ## 6. Requisitos do professor × situação
 
@@ -66,5 +72,5 @@ Roteiro em [`roteiro-apresentacao.md`](roteiro-apresentacao.md). Base pronta: `n
 | Repositório Git com código completo | ✅ https://github.com/guilhermeteixeira05/plantao-0317 |
 | README e instruções de execução | ✅ `README.md` |
 | Histórico de commits real da equipe | ⏳ Cada integrante faz os próprios commits (seção 4) |
-| Relatório técnico de usabilidade e acessibilidade | ✅ [`relatorio-tecnico-usabilidade-acessibilidade.md`](relatorio-tecnico-usabilidade-acessibilidade.md) (detalhes em `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`); faltam só os testes com pessoas reais |
-| Vídeo de até 10 min | ⏳ Roteiro e vídeo-base da partida prontos; narração pela equipe |
+| Relatório técnico de usabilidade e acessibilidade | ✅ [`relatorio-tecnico-usabilidade-acessibilidade.md`](relatorio-tecnico-usabilidade-acessibilidade.md) (detalhes em `heuristicas-nielsen.md`, `acessibilidade-wcag.md`, `evidencias-testes.md`), com o teste de 2 participantes reais (SUS 51,25). Limitações declaradas: amostra pequena e sem teste com leitor de tela |
+| Vídeo de até 10 min | ✅ Vídeo narrado pronto (falta subir e colocar o link no README) |

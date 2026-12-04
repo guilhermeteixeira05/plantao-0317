@@ -11,14 +11,16 @@
 🔎 HTML_CodeSniffer WCAG2AA — Configurações: 0 erro(s), 6 aviso(s) para revisão manual
 📸 confirmar-apagar.png
 📸 clima-recife.png
-🌦️ clima real: ☁️ Recife, Brasil: nublado | Temperatura: 27.4 °C | Precipitação: 0 mm | Vento: 13 km/h | Fonte: dados reais consultados agora · 18:04
+🌦️ clima real: 🌙 Recife, Brasil: céu limpo | Temperatura: 27.0 °C | Precipitação: 0 mm | Vento: 9 km/h | Fonte: dados reais consultados agora · 22:48
 🔎 HTML_CodeSniffer WCAG2AA — Clima: a ferramenta falhou internamente (Error: page.evaluate: TypeError: Cannot read properties of undefined (reading 'replace')); tela coberta pelo axe
 🪓 axe — Clima: 0 violação(ões) 
 📸 clima-erro-offline.png
 📴 sem internet: ⚠ Sem conexão com a internet. O jogo continua funcionando normalmente.
+📸 como-vencer.png
+🪓 axe — Como vencer (resumo no início do turno): 0 violação(ões) 
 📸 hud-partida.png
 🪓 axe — HUD da partida: 0 violação(ões) 
-🔎 HTML_CodeSniffer WCAG2AA — HUD da partida: 0 erro(s), 43 aviso(s) para revisão manual
+🔎 HTML_CodeSniffer WCAG2AA — HUD da partida: 0 erro(s), 47 aviso(s) para revisão manual
 ♿ árvore de acessibilidade salva: arvore-aria-hud.txt
 📸 fechamento-bloqueado.png
 📸 minigame-troco.png
@@ -36,24 +38,24 @@
 📸 cartao-compartilhamento.png (imagem gerada pelo próprio jogo)
 📝 texto de compartilhamento:
 🏪 PLANTÃO 03:17 — Calmo
-🔒 Fechei a loja às 03:22
+🔒 Fechei a loja às 03:23
 🧹 Tarefas 8/8 · 🧾 Clientes 3 · 🌀 Caos máx. 5%
 Eventos: ⚡✅
-🏆 "Funcionário do Mês" — 2.253 pts
-Jogue o mesmo turno: http://localhost:5173/?semente=ESYV44&dif=1
+🏆 "Funcionário do Mês" — 2.250 pts
+Jogue o mesmo turno: http://localhost:5173/?semente=9NTZ98&dif=1
 📸 por-que-perdi.png
 📸 recordes.png
 📸 alto-contraste-texto-grande.png
 🪓 axe — Menu em alto contraste + texto 130%: 0 violação(ões) 
 📸 menu-celular.png
 📱 390×844: rolagem horizontal no menu = nenhuma ✅
-🕹️ joystick (em-pe): personagem andou 54px
+🕹️ joystick (em-pe): personagem andou 72px
 📸 hud-celular-em-pe.png
 📱 controles de toque sobre o HUD (em-pe): não ✅
 📱 controles sobre o HUD com a lista de tarefas aberta (em-pe): não ✅
 📸 hud-celular-em-pe-tarefas-abertas.png
 📱 844×390: rolagem horizontal no menu = nenhuma ✅
-🕹️ joystick (deitado): personagem andou 52px
+🕹️ joystick (deitado): personagem andou 50px
 📸 hud-celular-deitado.png
 📱 controles de toque sobre o HUD (deitado): não ✅
 📱 controles sobre o HUD com a lista de tarefas aberta (deitado): não ✅

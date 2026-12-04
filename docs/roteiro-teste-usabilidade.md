@@ -1,6 +1,6 @@
 # Roteiro de teste de usabilidade com usuários reais
 
-> Modelo para a equipe aplicar. **Nenhum teste com usuários foi realizado até agora.** Registre só o que realmente acontecer.
+> Modelo para a equipe aplicar. Até agora o roteiro foi aplicado com **2 participantes**, sem cronômetro. O SUS veio primeiro em sim/não e depois na escala de 1 a 5, com média de **51,25** (ver [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md)). Nos próximos testes, usem direto a **escala de 1 a 5** no SUS; sem ela a nota não pode ser calculada. Registre só o que realmente acontecer.
 
 ## 1. Participantes
 - 5 a 8 pessoas do público-alvo (ver Etapa 1), idealmente incluindo: alguém que joga pouco, alguém que joga muito, alguém que usa só celular e, se possível, uma pessoa com baixa visão ou que usa leitor de tela.
@@ -46,3 +46,40 @@
 - Listar problemas por gravidade (0–4) e ligar cada um à heurística violada.
 - Corrigir os mais graves e registrar no Git (commits da equipe).
 - Atualizar personas/dores da Etapa 1 com o que foi confirmado ou refutado.
+
+## 7. Versão rápida para mandar por mensagem (WhatsApp)
+
+Para quem não pode participar ao vivo. A pessoa joga **a versão publicada** e responde logo depois. Copie e envie:
+
+```text
+Oi! Me ajuda num trabalho da faculdade? Leva uns 10 minutos.
+
+1) Jogue uma partida do PLANTÃO 03:17 no nível Calmo:
+https://guilhermeteixeira05.github.io/plantao-0317/
+
+2) Logo depois, responda cada frase com um número de 1 a 5:
+1 = discordo totalmente · 2 = discordo · 3 = neutro · 4 = concordo · 5 = concordo totalmente
+
+1. Eu jogaria este jogo com frequência.
+2. Achei o jogo desnecessariamente complexo.
+3. Achei o jogo fácil de jogar.
+4. Eu precisaria da ajuda de alguém para conseguir jogar.
+5. As partes do jogo (tarefas, minigames, menus) funcionam bem juntas.
+6. Achei o jogo inconsistente (coisas parecidas funcionando de jeitos diferentes).
+7. A maioria das pessoas aprenderia a jogar rapidamente.
+8. Achei o jogo complicado de jogar.
+9. Me senti confiante jogando.
+10. Precisei aprender muitas coisas antes de conseguir jogar.
+
+3) Responda também:
+a) Você venceu ou perdeu? Por quê?
+b) O que foi mais confuso?
+c) O jogo assustou demais, de menos ou na medida?
+d) Jogou no celular ou no computador?
+
+Não tem resposta certa: seja sincero. Pode responder assim:
+1: _ 2: _ 3: _ 4: _ 5: _ 6: _ 7: _ 8: _ 9: _ 10: _
+a) ... b) ... c) ... d) ...
+```
+
+Com as respostas, preencha o [modelo](testes-usuarios/MODELO.md) e calcule a nota SUS de cada pessoa: nas frases **ímpares** faça *resposta − 1*; nas **pares** faça *5 − resposta*; some tudo e multiplique por **2,5** (resultado de 0 a 100; a meta da Etapa 2 é **≥ 68**). Nessa versão por mensagem não há tempos medidos: registre "não medido".

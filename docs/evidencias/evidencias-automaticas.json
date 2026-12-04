@@ -30,7 +30,7 @@
     },
     "HUD": {
       "errors": [],
-      "warnings": 43,
+      "warnings": 47,
       "notices": 27
     },
     "Resultado": {
@@ -41,6 +41,7 @@
   },
   "axe": {
     "clima": [],
+    "Como vencer": [],
     "hud": [],
     "troco": [],
     "pausa": [],

@@ -2,10 +2,10 @@
   - heading "PLANTÃO 03:17" [level=1]
   - paragraph: FECHA ESSA LOJA!
   - paragraph: “Você só precisa terminar seu turno. O problema é que os clientes não são normais.”
-  - region "📅 Desafio diário — 02/12/2026":
-    - heading "📅 Desafio diário — 02/12/2026" [level=2]
+  - region "📅 Desafio diário — 03/12/2026":
+    - heading "📅 Desafio diário — 03/12/2026" [level=2]
     - paragraph: Mesma sequência de eventos para todo mundo hoje · dificuldade Estranho.
-    - paragraph: "Código do turno: P317-20261202"
+    - paragraph: "Código do turno: P317-20261203"
     - button "Jogar o desafio de hoje"
     - button "🔗 Copiar link"
     - status

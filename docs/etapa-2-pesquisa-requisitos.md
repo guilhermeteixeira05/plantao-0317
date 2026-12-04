@@ -103,7 +103,7 @@ Páginas acessadas e conferidas em **30/11/2026**:
 | RNF06 | Sem violência gráfica | Terror por luz, som e situações; nenhuma imagem violenta |
 | RNF07 | Assets originais/licenciados | Pixel art e áudio gerados por código; fontes OFL (ver README) |
 | RNF08 | Privacidade | Sem login/rastreamento; à API vão só o nome da cidade e as coordenadas da cidade escolhida |
-| RNF09 | Testabilidade | 62 testes automatizados (Vitest) |
+| RNF09 | Testabilidade | 65 testes automatizados (Vitest) |
 
 ## 6. Regras de negócio
 
@@ -148,4 +148,11 @@ Páginas acessadas e conferidas em **30/11/2026**:
 | Satisfação | SUS ≥ 68 | Questionário SUS |
 | Compartilhamento | ≥ 50% dizem que compartilhariam o resultado | Pergunta pós-teste |
 
-> Essas metas ainda **não foram medidas** — dependem dos testes com usuários reais (ver [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md)).
+> **Primeira medição (2 participantes, ver [`testes-usuarios/guilherme.md`](testes-usuarios/guilherme.md)):**
+> - Aprendizado: os dois concluíram a 1ª tarefa, mas o tempo **não foi medido**.
+> - Eficácia: **0 de 2** venceram.
+> - Compreensão da derrota: **0 de 2**.
+> - SUS (escala de 1 a 5): **51,25** de média (P1: 60 · P2: 42,5), abaixo da meta de 68.
+> - Compartilhamento: **0 de 2**.
+>
+> Nenhuma meta foi atingida até agora. A amostra é pequena e o teste precisa ser repetido com mais pessoas (ver [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md)).

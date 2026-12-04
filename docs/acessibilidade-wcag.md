@@ -26,7 +26,7 @@ O Phaser desenha num `<canvas>`, que não é acessível por si só. Por isso:
 | Controle de volume | Geral, música e efeitos + silenciar (também na pausa). |
 | Pausa | Esc/P/⏸ a qualquer momento; pausa automática ao trocar de aba (2.2.1/2.2.2). |
 | Interface responsiva | Desktop, celular em pé e deitado; texto até 130%. |
-| Mensagens dinâmicas | Toasts em `role="log"` + `aria-live="polite"`; urgentes em `role="alert"`; status dos minigames em `role="status"`. |
+| Mensagens dinâmicas | Toasts em `role="log"` + `aria-live="polite"`; urgentes em `role="alert"`; status dos minigames e linha "🎯 próximo passo" do HUD em `role="status"`. |
 | Diálogos | `role="dialog"`/`alertdialog`, `aria-modal`, título associado, foco preso e devolvido ao fechar, Esc fecha. |
 
 ## 3. Testes realizados (30/11/2026)
@@ -45,6 +45,7 @@ O Phaser desenha num `<canvas>`, que não é acessível por si só. Por isso:
 | HUD em partida | 0 | Itens "incompletos" de contraste: textos sobre o canvas (axe não consegue calcular o fundo) |
 | Minigames: maquininha, termostato, cadeado, conferência, reposição, decisão | 0 | Na 1ª rodada houve 2 violações (`aria-prohibited-attr` e `label-content-name-mismatch`); **corrigidas** e reauditadas com 0 |
 | Pausa | 0 | |
+| Como vencer (resumo no início do turno, criado em 03/12/2026) | 0 | Diálogo com foco no botão "Começar o turno"; o relógio fica parado enquanto ele está aberto |
 
 ### 3.2 Lighthouse 12.6.1 (perfil mobile, build de produção, menu principal)
 
@@ -65,7 +66,7 @@ Relatório completo: [`evidencias/lighthouse-menu.report.html`](evidencias/light
 | **Lighthouse 12.6.1** (mobile) | Desempenho **99** · Acessibilidade **100** · Boas práticas **100** · SEO **100** — [relatório](evidencias/lighthouse-publicado.report.html) |
 
 ### 3.3 Testes automatizados de componentes (jsdom + axe, sem a regra de contraste)
-Minigame do caixa, quadro de luz, diálogo de confirmação e tela de configurações: 0 violações. Ver [`evidencias-testes.md`](evidencias-testes.md).
+Minigame do caixa, quadro de luz, diálogo de confirmação, tela de configurações e resumo "Como vencer": 0 violações. Ver [`evidencias-testes.md`](evidencias-testes.md).
 
 ### 3.4 HTML_CodeSniffer 2.5.1 (segundo motor de regras, padrão WCAG2AA) — `npm run evidencias`
 
@@ -101,7 +102,7 @@ Fórmula de luminância do WCAG aplicada a **44 combinações** de texto × fund
 
 | Pendência | Como fazer |
 |---|---|
-| Jogar uma partida com leitor de tela de verdade | NVDA (Windows, gratuito) ou TalkBack (Android): ligar e jogar o Calmo; anotar o que foi difícil |
+| Jogar uma partida com leitor de tela de verdade | **Não foi realizado** no prazo do projeto. Fica como limitação: a compatibilidade com NVDA/TalkBack foi avaliada só pelas árvores de acessibilidade (seção 3.7) e pelas ferramentas automáticas. Para fazer depois: ligar o NVDA (Windows) ou o TalkBack (Android), jogar o Calmo e anotar o que foi difícil |
 | Teste com pessoas com deficiência / baixa visão | Roteiro em [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md) |
 
 ## 5. Limitações conhecidas

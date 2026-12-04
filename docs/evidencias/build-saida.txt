@@ -1,4 +1,4 @@
-﻿
+
 > plantao-0317@1.0.0 build
 > tsc -b && vite build
 
@@ -21,10 +21,9 @@ dist/assets/press-start-2p-latin-ext-400-normal-DpfYvR5A.woff2         9.86 kB
 dist/assets/press-start-2p-latin-400-normal-_wFEWmAB.woff2            12.51 kB
 dist/assets/vt323-latin-ext-400-normal-iUdYUaX4.woff2                 16.37 kB
 dist/assets/vt323-latin-400-normal-wDgJuOC9.woff2                     17.94 kB
-dist/assets/index-yBrbQuBu.css                                        33.41 kB │ gzip:  15.52 kB
-dist/assets/createGame-BUKErEV3.js                                    86.68 kB │ gzip:  30.19 kB
-dist/assets/index-B_whByGS.js                                         97.27 kB │ gzip:  32.45 kB
+dist/assets/index-D7q7QIsY.css                                        33.70 kB │ gzip:  15.61 kB
+dist/assets/createGame-gc4oBvhu.js                                    88.43 kB │ gzip:  30.73 kB
+dist/assets/index-DcMuNQ4Q.js                                         98.72 kB │ gzip:  32.63 kB
 dist/assets/react-BdZgHC1P.js                                        141.61 kB │ gzip:  45.44 kB
 dist/assets/phaser-0YPJO2g1.js                                     1,481.77 kB │ gzip: 339.84 kB
-✓ built in 7.87s
-
+✓ built in 16.79s

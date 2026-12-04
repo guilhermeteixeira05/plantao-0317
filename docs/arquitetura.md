@@ -23,7 +23,7 @@ flowchart LR
   React --> Serviços
 ```
 
-**Princípio:** regras do jogo **não dependem** do Phaser nem do React. A cena (Phaser) só desenha, move e detecta proximidade; o `ShiftController` decide relógio, caos, objetivos, vitória/derrota. A interface (React) renderiza HUD, menus e minigames em HTML semântico. Os dois mundos conversam só pela `GameBridge` (`src/game/core/bridge.ts`).
+**Princípio:** regras do jogo **não dependem** do Phaser nem do React. A cena (Phaser) só desenha, move e detecta proximidade; o `ShiftController` decide relógio, caos, objetivos, vitória/derrota e o "próximo passo" mostrado no HUD (`nextStep()`). A interface (React) renderiza HUD, menus e minigames em HTML semântico. Os dois mundos conversam só pela `GameBridge` (`src/game/core/bridge.ts`).
 
 ## 2. Estrutura de pastas
 

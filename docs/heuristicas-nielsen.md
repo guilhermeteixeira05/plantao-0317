@@ -2,7 +2,7 @@
 
 Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design* (https://www.nngroup.com/articles/ten-usability-heuristics/, acesso em 30/11/2026).
 
-**Como ler a coluna "Verificação":** "Verificado no navegador" = a equipe de desenvolvimento conferiu a funcionalidade rodando o jogo (sessão de testes de 30/11/2026, ver [`evidencias-testes.md`](evidencias-testes.md)). "Teste automatizado" = coberto por teste Vitest. **A verificação com usuários reais ainda é pendente.**
+**Como ler a coluna "Verificação":** "Verificado no navegador" = a equipe de desenvolvimento conferiu a funcionalidade rodando o jogo (sessão de testes de 30/11/2026, ver [`evidencias-testes.md`](evidencias-testes.md)). "Teste automatizado" = coberto por teste Vitest. **A verificação com usuários reais é parcial**: 2 participantes; resultado no resumo, no fim do documento.
 
 **Evidência visual:** todas as imagens citadas estão em [`evidencias/`](evidencias/) e foram capturadas do jogo rodando de verdade (roteiro `npm run evidencias`, 30/11/2026).
 
@@ -10,7 +10,7 @@ Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design*
 
 ### H1 — Visibilidade do status do sistema
 - **Conceito:** o sistema informa o que está acontecendo, com feedback rápido.
-- **Aplicação:** relógio da madrugada (03:17→06:00) e tempo real restante; medidor de caos com número, nome da faixa e ícone; barra de paciência + "!" sobre cada cliente; lista de tarefas com progresso (1/4); zona atual e item na mão; eventos ativos com o que fazer; contador "Troco montado: R$ X"; barra de carregamento.
+- **Aplicação:** linha **"🎯 próximo passo"** no alto da tela (mostra o que fazer agora e o que falta, das tarefas até a porta da frente); aviso com som quando o fechamento é liberado; relógio da madrugada (03:17→06:00) e tempo real restante; medidor de caos com número, nome da faixa e ícone; barra de paciência + "!" sobre cada cliente; lista de tarefas com progresso (1/4); zona atual e item na mão; eventos ativos com o que fazer; contador "Troco montado: R$ X"; barra de carregamento.
 - **Tela/funcionalidade:** HUD da partida, minigames, carregamento.
 - **Evidência:** [`hud-partida.png`](evidencias/hud-partida.png), [`minigame-troco.png`](evidencias/minigame-troco.png).
 - **Verificação:** verificado no navegador; medidor com `role="meter"` e `aria-valuetext` (teste automatizado).
@@ -73,10 +73,10 @@ Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design*
 
 ### H10 — Ajuda e documentação
 - **Conceito:** ajuda fácil de achar e focada na tarefa.
-- **Aplicação:** tela "Como jogar" (objetivo, controles, tarefas, ameaças e contra-ataques, caos, vitória/derrota); ajuda também dentro da pausa; dicas na tela de carregamento; cada minigame explica a regra no topo; eventos ativos mostram o que fazer; README e docs.
+- **Aplicação:** resumo **"Como vencer"** no início do turno (com o relógio parado), que aparece até a primeira vitória e também fica na pausa; tela "Como jogar" (objetivo, controles, tarefas, ameaças e contra-ataques, caos, vitória/derrota); ajuda também dentro da pausa; dicas na tela de carregamento; cada minigame explica a regra no topo; eventos ativos mostram o que fazer; README e docs.
 - **Tela:** Como jogar, pausa, carregamento.
-- **Evidência:** [`como-jogar.png`](evidencias/como-jogar.png).
-- **Verificação:** verificado no navegador; 0 violações axe na tela.
+- **Evidência:** [`como-jogar.png`](evidencias/como-jogar.png), [`como-vencer.png`](evidencias/como-vencer.png).
+- **Verificação:** verificado no navegador; 0 violações axe nas duas telas. O resumo "Como vencer" foi criado depois do teste com usuários (os 2 participantes não entenderam como vencer) e ainda precisa ser testado com pessoas.
 
 ---
 
@@ -84,4 +84,4 @@ Fonte: Nielsen Norman Group, *10 Usability Heuristics for User Interface Design*
 
 | Heurística | Implementada | Verificação técnica | Validação com usuários |
 |---|---|---|---|
-| H1 a H10 | ✅ as 10 | ✅ navegador + testes | ⏳ pendente (equipe) |
+| H1 a H10 | ✅ as 10 | ✅ navegador + testes | ⚠️ **parcial** (2 participantes): H2/H8 (quadro de luz) corrigidas; H10 e H1 (os dois não entenderam como vencer) corrigidas com o resumo "Como vencer" e a linha "próximo passo". Falta testar de novo ([registro](testes-usuarios/guilherme.md)) |

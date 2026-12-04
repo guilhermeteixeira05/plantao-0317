@@ -1,12 +1,13 @@
 - img "Mercadinho visto de cima. Mova-se com WASD ou setas, interaja com E, pause com Esc. As informações do jogo estão no painel de status."
 - banner "Status do turno":
   - timer "Horário 03:17. Turno termina às 06:00.": 03:17
-  - text: Fim às 06:00 · 5:59 reais restantes 📍 Corredores
+  - text: Fim às 06:00 · 5:58 reais restantes 📍 Corredores
+  - status: "PRÓXIMO PASSO Termine as tarefas da lista (faltam 4) e depois feche a loja Falta: caixa 0/3 · prateleiras 0/2 · sujeiras 0/2 · estoque"
   - region "TAREFAS":
     - heading "TAREFAS" [level=2]
     - list:
       - listitem: Atender clientes no caixa 0/3 (pendente)
-      - listitem: "Repor prateleiras 0/2 (pendente) Falta: Enlatados (Gôndola 3), Higiene (Gôndola 4)"
+      - listitem: "Repor prateleiras 0/2 (pendente) Falta: Enlatados (Gôndola 3), Biscoitos (Gôndola 1)"
       - listitem: Limpar sujeiras 0/2 (pendente) Pegue o rodo no balde perto do caixa
       - listitem: Conferir estoque (pendente) Mesa de conferência no Estoque
       - listitem: Achar as chaves (bloqueada até terminar as obrigatórias)
@@ -15,7 +16,7 @@
       - listitem: Trancar a porta da frente (bloqueada até terminar as obrigatórias)
   - button "Ocultar tarefas" [expanded]: 📋
   - button "Pausar o jogo (Esc)": ⏸
-  - text: CAOS Tranquilo 5%
+  - text: CAOS Tranquilo 4%
   - meter "CAOS"
   - text: "⭐ 0 pts · 🧍 fila: 0 · 😵 2 ❔ clima fictício"
 - log "Mensagens do turno": "03:17 — Seu turno começou. Pode ir para o salão. Dificuldade: Calmo."

@@ -9,15 +9,15 @@ Data da sessão de testes: **30/11/2026**. Ambiente: Windows 11, Node 26.13.1, n
 - Phaser fica num pacote separado e só é baixado quando o turno começa (menu leve).
 
 ## 2. Testes automatizados (Vitest)
-**62 testes, 62 aprovados, 5 arquivos.** Saída completa: [`evidencias/vitest-saida.txt`](evidencias/vitest-saida.txt).
+**65 testes, 65 aprovados, 5 arquivos** (atualizado em 03/12/2026). Saída completa: [`evidencias/vitest-saida.txt`](evidencias/vitest-saida.txt).
 
 | Arquivo | O que cobre |
 |---|---|
 | `core.test.ts` (18) | RNG com semente, formatação, catálogo × handlers, agenda de eventos (determinismo, ordem, apagão garantido, sem repetição seguida, influência do clima), diretor que adia sem reordenar, desafio diário determinístico independente do clima, links de amigo |
-| `rules.test.ts` (13) | Caos (faixas, pressão, limites, multiplicador), liberação do fechamento, fim por tempo e por caos, desmaios perdoados, pontuação, multiplicador, títulos, conquistas |
-| `minigames-map.test.ts` (12) | Troco mínimo em R$, avaliação do troco, quadro de luz sempre solucionável, PVPS, rodo, conferência sem iscas iguais, termostato/cadeado/maquininha, mapa retangular, tudo alcançável, caminho dos clientes, linha de visão |
+| `rules.test.ts` (14) | Caos (faixas, pressão, limites, multiplicador), liberação do fechamento, **"próximo passo" na ordem certa (tarefas → chaves → geladeiras → porta dos fundos → porta da frente)**, fim por tempo e por caos, desmaios perdoados, pontuação, multiplicador, títulos, conquistas |
+| `minigames-map.test.ts` (11) | Troco mínimo em R$, avaliação do troco, PVPS, rodo, conferência sem iscas iguais, termostato/cadeado/maquininha, mapa retangular, tudo alcançável, caminho dos clientes, linha de visão |
 | `services.test.ts` (12) | Open-Meteo (URLs, normalização, erros, cache, offline), LocalStorage (salvar/carregar, JSON corrompido, migração, recordes/diário, reset), texto de compartilhamento |
-| `ui-a11y.test.tsx` (7) | Minigame do caixa jogado por clique, erro + Esc sem penalidade, axe sem violações (caixa, quadro de luz, confirmação, configurações), medidor de caos acessível |
+| `ui-a11y.test.tsx` (10) | Minigame do caixa jogado por clique, erro + Esc sem penalidade, quadro de luz (botão e Esc), **resumo "Como vencer" (foco, Esc) e HUD com o próximo passo (computador e celular)**, axe sem violações, medidor de caos acessível |
 
 ### Bugs encontrados pelos testes e corrigidos
 1. **Dois apagões seguidos** nas dificuldades 4–5 (o teste de agenda pegou). Correção: o 2º apagão só pode vir depois do garantido.
@@ -62,6 +62,12 @@ Roteiros executados interagindo com a interface real (cliques/teclas nos minigam
 10. **Boneco de posto mais rápido que o jogador** no Impossível (até ~175 px/s contra 150). Corrigido (máx. ≈149) + rangido de aviso.
 11. **Madrugada Impossível sem tempo suficiente** (faltavam ~20%). Rebalanceada junto com o Pânico (seção 4).
 12. **Quadro de luz simplificado (apontado por 2 participantes reais; ver `testes-usuarios/guilherme.md`, 02/12/2026):** o quebra-cabeça de 9 disjuntores foi trocado por um único botão "Religar a energia". O apagão continua perigoso por causa da Sombra e da caminhada até o Depósito.
+13. **Como vencer não ficava claro (apontado pelos 2 participantes reais; ver `testes-usuarios/guilherme.md`, 03/12/2026).** Os dois não entenderam o fechamento e não venceram. Foram feitas três correções:
+   - **resumo "Como vencer"** no início do turno, com o relógio parado, até a primeira vitória; ele também fica na pausa;
+   - linha **"🎯 próximo passo"** sempre visível no HUD, inclusive no celular, onde a lista de tarefas fica recolhida;
+   - **aviso com som** quando o fechamento é liberado; a porta da frente bloqueada agora diz exatamente o que falta (ex.: "falta: caixa 1/3, sujeiras 0/2").
+
+   Verificação: 3 testes novos (65 no total), axe com 0 violações no resumo e no HUD, celular em pé e deitado sem controles sobre o HUD, contraste com os mesmos pares de cores já medidos (44/44) e partida completa do robô (seção 4). **Falta testar de novo com pessoas.**
 
 ## 4. Partidas automáticas completas (robô jogador) — `npm run partida -- <1-5>`
 
@@ -85,7 +91,9 @@ A semente é fixa por dificuldade, então qualquer um repete a mesma partida.
 | 5 Impossível (5ª, **jogador experiente**: metade do tempo para pensar em cada minigame) | ✅ **Vitória** 05:19, 78 s de sobra, 8/8, 5.170 pts, caos máx. 56% | — | — | **Conclusão:** possível só com domínio do jogo, como a dificuldade promete; jogadores comuns perdem (ver Calmo→Pânico para a curva) |
 | 4 Pânico | — | — | (rebalanceado junto com o Impossível) | ✅ Vitória 05:55, 9 s de sobra, 8/8, caos máx. 76%: difícil, mas possível |
 
-Arquivos de cada rodada (ações minuto a minuto, eventos, estatísticas e tela final): [`evidencias/partidas/`](evidencias/partidas/). Vídeo da partida do Calmo: `apresentacao/partida-demo-dificuldade-1-calmo.webm` (fica no computador, fora do Git, porque tem 85 MB).
+**Depois da correção "como vencer" (03/12/2026):** o Calmo foi jogado de novo, agora com o resumo "Como vencer" aparecendo no início. O robô fecha o resumo e joga normalmente: ✅ vitória às 05:19, 89 s de sobra, "Funcionário do Mês", 1.810 pts, 0 erros na página. A mudança não atrapalhou a partida.
+
+Arquivos de cada rodada (ações minuto a minuto, eventos, estatísticas e tela final): [`evidencias/partidas/`](evidencias/partidas/). Vídeo de apresentação narrado: `apresentacao/video-demonstracao.mp4`, gerado com `npm run partida -- 1 --demo`. Mostra a partida completa no Calmo (código `PLANTA3`), já com o resumo "Como vencer", jogada pelo jogador automático, com o som do jogo, narração em voz sintética e legendas. Fica no computador, fora do Git, por causa do tamanho.
 
 > As partidas acima foram jogadas com o quebra-cabeça antigo dos disjuntores. Com o botão simples o apagão ficou mais rápido de resolver, então as vitórias continuam valendo (o jogo só ficou um pouco mais fácil).
 
@@ -135,6 +143,7 @@ Desempenho 95 · Acessibilidade 100 · Boas práticas 100 · SEO 91 (depois diss
 | Minigames: troco · maquininha · quadro de luz · cadeado | [`minigame-troco.png`](evidencias/minigame-troco.png) · [`minigame-maquininha.png`](evidencias/minigame-maquininha.png) · [`quadro-de-luz.png`](evidencias/quadro-de-luz.png) · [`minigame-cadeado.png`](evidencias/minigame-cadeado.png) |
 | Pausa · confirmação de apagar progresso | [`pausa.png`](evidencias/pausa.png) · [`confirmar-apagar.png`](evidencias/confirmar-apagar.png) |
 | Vitória · derrota explicada · cartão de compartilhamento | [`vitoria.png`](evidencias/vitoria.png) · [`por-que-perdi.png`](evidencias/por-que-perdi.png) · [`cartao-compartilhamento.png`](evidencias/cartao-compartilhamento.png) |
+| Resumo "Como vencer" no início do turno (até a 1ª vitória) | [`como-vencer.png`](evidencias/como-vencer.png) |
 | Celular em pé e deitado (com e sem a lista de tarefas) | [`hud-celular-em-pe.png`](evidencias/hud-celular-em-pe.png) · [`hud-celular-em-pe-tarefas-abertas.png`](evidencias/hud-celular-em-pe-tarefas-abertas.png) · [`hud-celular-deitado.png`](evidencias/hud-celular-deitado.png) · [`hud-celular-deitado-tarefas-abertas.png`](evidencias/hud-celular-deitado-tarefas-abertas.png) |
 
 ## 9. Site publicado (01/12/2026)
@@ -147,5 +156,5 @@ Desempenho 95 · Acessibilidade 100 · Boas práticas 100 · SEO 91 (depois diss
 
 ## 10. O que só pessoas podem testar
 - **Testes de usabilidade com usuários reais** (roteiro em [`roteiro-teste-usabilidade.md`](roteiro-teste-usabilidade.md)).
-- **Leitor de tela** usado por uma pessoa (NVDA/TalkBack) em uma partida completa.
-- **Celular físico** (aqui foi emulado) e, se quiserem, Firefox instalado.
+- **Leitor de tela** usado por uma pessoa (NVDA/TalkBack) em uma partida completa: **não foi realizado** (limitação registrada no relatório técnico).
+- **Celular físico:** um participante do teste com usuários (P2) jogou num celular de verdade, sem print ([registro](testes-usuarios/guilherme.md)). Firefox instalado: não testado. Já feito em **celulares virtuais** (iPhone 13 com WebKit e Pixel 7 com Chrome, no site publicado): 24/24 verificações aprovadas — ver [`teste-celular-virtual.md`](teste-celular-virtual.md).
