@@ -1,0 +1,62 @@
+[
+  {
+    "aparelho": "iPhone 13 (WebKit/Safari)",
+    "orientacao": "em-pe",
+    "tela": "390×664",
+    "checks": {
+      "menu sem rolagem lateral": true,
+      "controles de toque aparecem": true,
+      "joystick move o personagem (mudou de área)": true,
+      "controles não cobrem o HUD": true,
+      "pausa abre pelo toque": true,
+      "sem erros no console": true
+    },
+    "zonas": "📍 Área de Funcionários → 📍 Loja",
+    "erros": []
+  },
+  {
+    "aparelho": "iPhone 13 (WebKit/Safari)",
+    "orientacao": "deitado",
+    "tela": "750×342",
+    "checks": {
+      "menu sem rolagem lateral": true,
+      "controles de toque aparecem": true,
+      "joystick move o personagem (mudou de área)": true,
+      "controles não cobrem o HUD": true,
+      "pausa abre pelo toque": true,
+      "sem erros no console": true
+    },
+    "zonas": "📍 Área de Funcionários → 📍 Loja",
+    "erros": []
+  },
+  {
+    "aparelho": "Pixel 7 (Chrome)",
+    "orientacao": "em-pe",
+    "tela": "412×839",
+    "checks": {
+      "menu sem rolagem lateral": true,
+      "controles de toque aparecem": true,
+      "joystick move o personagem (mudou de área)": true,
+      "controles não cobrem o HUD": true,
+      "pausa abre pelo toque": true,
+      "sem erros no console": true
+    },
+    "zonas": "📍 Área de Funcionários → 📍 Geladeiras",
+    "erros": []
+  },
+  {
+    "aparelho": "Pixel 7 (Chrome)",
+    "orientacao": "deitado",
+    "tela": "863×360",
+    "checks": {
+      "menu sem rolagem lateral": true,
+      "controles de toque aparecem": true,
+      "joystick move o personagem (mudou de área)": true,
+      "controles não cobrem o HUD": true,
+      "pausa abre pelo toque": true,
+      "sem erros no console": true
+    },
+    "zonas": "📍 Área de Funcionários → 📍 Geladeiras",
+    "erros": []
+  }
+]
